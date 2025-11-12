@@ -1,0 +1,5170 @@
+1
+00:00:40,073 --> 00:00:41,518
+(DOOR開放）
+(DOOR OPENS)
+
+2
+00:00:43,143 --> 00:00:44,645
+(DOOR關閉）
+(DOOR CLOSES)
+
+3
+00:00:44,978 --> 00:00:46,548
+（腳步）
+(FOOTSTEPS)
+
+4
+00:01:03,163 --> 00:01:04,938
+特工1：約翰尼·英格利希。
+AGENT 1: Johnny English.
+
+5
+00:01:07,367 --> 00:01:10,246
+特工2：五年前，他是我們的頂級特工。
+AGENT 2: Five years ago, he was our top agent.
+
+6
+00:01:10,571 --> 00:01:13,882
+特工1：是的。在莫三比克，他的注意力從球上移開了。
+AGENT 1: Yeah. Took his eye off the ball in Mozambique.
+
+7
+00:01:20,047 --> 00:01:21,082
+（SIGHS）
+(SIGHS)
+
+8
+00:01:28,288 --> 00:01:30,290
+一定是他嗎？
+Does it have to be him?
+
+9
+00:01:30,390 --> 00:01:33,098
+他是我們的聯繫人唯一願意交談的人。
+He's the only one our contact will talk to.
+
+10
+00:01:35,929 --> 00:01:37,931
+特工1：那麼他在哪裡？
+AGENT 1: So where is he?
+
+11
+00:01:51,244 --> 00:01:52,723
+（僧侶大喊大叫）
+(MONKS YELLING)
+
+12
+00:02:07,628 --> 00:02:12,600
+王：你來這裡是為了忘記你的恥辱生活。
+WANG: You came here to forget your life of shame.
+
+13
+00:02:13,667 --> 00:02:20,642
+但你必須踏上通往新生活的道路並不容易，英國人。
+But the path you must tread to new life will be not be easy, English.
+
+14
+00:02:21,975 --> 00:02:23,977
+(MONK咕嚕聲）
+(MONK GRUNTING)
+
+15
+00:02:26,079 --> 00:02:33,088
+王：我們這裡的目的很簡單。強化弱者。
+WANG: Our purpose here is simple. To strengthen what is weak.
+
+16
+00:02:35,622 --> 00:02:38,535
+讓柔軟的事物變得堅硬。
+Make hard what is soft.
+
+17
+00:02:38,792 --> 00:02:40,635
+（大喊大叫）
+(YELLING)
+
+18
+00:02:52,172 --> 00:02:55,381
+王：這需要時間。
+WANG: This will take time.
+
+19
+00:02:56,143 --> 00:02:58,054
+（嗚咽）
+(WHIMPERING)
+
+20
+00:03:00,180 --> 00:03:05,027
+思想必須是身體的主人。
+Mind must be master of the body.
+
+21
+00:03:07,954 --> 00:03:13,529
+強大的心靈可以使身體擺脫痛苦。
+Strong mind can separate the body from its suffering.
+
+22
+00:03:16,363 --> 00:03:18,809
+注意力集中，英格力。
+Good concentration, English.
+
+23
+00:03:19,900 --> 00:03:23,370
+抱歉？（感嘆）熱！熱！熱！熱！
+Sorry? (EXCLAIMS) Hot! Hot! Hot! Hot!
+
+24
+00:03:27,808 --> 00:03:30,049
+王：你不年輕了。
+WANG: You are not young.
+
+25
+00:03:31,645 --> 00:03:36,219
+但隨著年齡的增長，智慧隨之而來。
+But with age comes wisdom.
+
+26
+00:03:37,384 --> 00:03:38,419
+（大喊大叫）
+(YELLING)
+
+27
+00:03:53,433 --> 00:03:55,174
+（咕嚕聲）
+(GRUNTING)
+
+28
+00:03:56,336 --> 00:04:00,045
+王：當思想掌控身體時，
+WANG: When mind is master of the body,
+
+29
+00:04:00,941 --> 00:04:03,751
+你將再次成為戰士。
+you will be warrior once more.
+
+30
+00:04:04,911 --> 00:04:05,946
+（叫喊）
+(YELLS)
+
+31
+00:04:06,613 --> 00:04:08,786
+（蒙克斯·切赫）
+(MONKS CHEERING)
+
+32
+00:04:10,951 --> 00:04:13,864
+英語：大師，我的命運是什麼？
+ENGLISH: Master, what is my destiny?
+
+33
+00:04:15,756 --> 00:04:19,761
+我與更高的力量有聯繫。
+I'm in touch with a higher power.
+
+34
+00:04:27,901 --> 00:04:28,936
+（電腦蜂鳴聲）
+(COMPUTER BEEPS)
+
+35
+00:04:29,736 --> 00:04:35,243
+軍情七處希望您乘坐第一趟航班返回倫敦
+MI7 wants you on the first flight back to London
+
+36
+00:04:41,148 --> 00:04:45,255
+大師，我準備好了嗎？
+Master, am I ready?
+
+37
+00:04:47,788 --> 00:04:48,892
+號
+No.
+
+38
+00:04:51,124 --> 00:04:53,627
+靠窗座位還是靠過道座位？
+Window seat or aisle?
+
+39
+00:05:48,615 --> 00:05:50,959
+接待員1：請稍等。早上好先生
+RECEPTIONIST 1: One moment, please. Good morning, sir.
+
+40
+00:05:51,017 --> 00:05:53,361
+接待員2：東芝英國情報局。
+RECEPTIONIST 2: Toshiba British Intelligence.
+
+41
+00:05:54,020 --> 00:05:56,967
+如需電子產品，請按1。要與特工通話，請按2。
+For electronic products press one. To speak to an agent, press two.
+
+42
+00:05:58,859 --> 00:06:01,339
+當然可以先生.我可以將您重定向到我們的網站嗎？
+Certainly, sir. Can I redirect you to our website?
+
+43
+00:06:01,394 --> 00:06:04,898
+www.spyingforyou.gov.uk.
+www.spyingforyou.gov.uk.
+
+44
+00:06:04,998 --> 00:06:06,568
+東芝英國情報局。
+Toshiba British Intelligence.
+
+45
+00:06:07,133 --> 00:06:08,578
+早上好先生我能幫你嗎？
+Good morning, sir. Can I help you?
+
+46
+00:06:09,035 --> 00:06:10,639
+約翰尼·英格利希。
+Johnny English.
+
+47
+00:06:10,737 --> 00:06:12,216
+接待員：Pegasus正在等您。
+RECEPTIONIST: Pegasus is expecting you.
+
+48
+00:06:12,973 --> 00:06:14,043
+看著鏡頭。
+Look into the camera.
+
+49
+00:06:20,814 --> 00:06:21,986
+別笑
+Don't smile.
+
+50
+00:06:26,887 --> 00:06:30,232
+帕梅拉·桑頓，Ml負責人？
+Pamela Thornton, Head of Ml?
+
+51
+00:06:30,423 --> 00:06:32,164
+約翰尼·英格利希。
+Johnny English.
+
+52
+00:06:32,592 --> 00:06:33,832
+坐吧
+Have a seat.
+
+53
+00:06:35,996 --> 00:06:38,738
+你已經離開一段時間了，英國人。
+You've been away for some time, English.
+
+54
+00:06:39,599 --> 00:06:42,011
+但你並沒有被遺忘。
+But you haven't been forgotten.
+
+55
+00:06:42,836 --> 00:06:44,611
+- 英語：來吧。-（yewls）
+- ENGLISH: Come on. -(YOWLS)
+
+56
+00:06:45,071 --> 00:06:49,076
+這裡的人們經常談論您在莫三比克的冒險經歷。
+People here often talk about your adventures in Mozambique.
+
+57
+00:06:52,345 --> 00:06:55,690
+嗯，Ml？從那時起已經走過了很長的路
+Well, Ml? has come a long way since then
+
+58
+00:06:55,749 --> 00:06:59,959
+槍枝、快車和沙文主義都即將消失。
+The guns, the fast cars, and the chauvinism are all on their way out.
+
+59
+00:07:00,353 --> 00:07:02,026
+(WIND吹）
+(WIND BLOWING)
+
+60
+00:07:02,522 --> 00:07:05,128
+坦率地說，我不想看到你回來。
+Frankly, I didn't want to see you back.
+
+61
+00:07:05,358 --> 00:07:08,202
+你是我加入這份工作想要改變的一切。
+You are everything I came into this service to change.
+
+62
+00:07:08,962 --> 00:07:11,374
+- 但我無能為力。- （貓喵）
+- But my hands are tied. -(CAT MEOWS)
+
+63
+00:07:11,464 --> 00:07:15,207
+有時一個人不得不違背自己更好的判斷。
+And there are times when one has to go against one's better judgement.
+
+64
+00:07:17,637 --> 00:07:19,116
+我們遇到了一個情況。
+We have a situation.
+
+65
+00:07:21,308 --> 00:07:22,878
+的確.
+Indeed.
+
+66
+00:07:25,211 --> 00:07:28,317
+有一隻好貓。有一隻好貓。
+There's a good puss. There's a good puss.
+
+67
+00:07:31,484 --> 00:07:34,124
+有一個很好的陰道。誰是好娘娘腔？
+There's a good pussy. Who's a good pussy?
+
+68
+00:07:34,220 --> 00:07:36,564
+- 我印象深刻。- 誰是好娘娘腔？
+- I'm impressed. - Who's a good pussy?
+
+69
+00:07:36,656 --> 00:07:39,136
+菲爾比從不讓陌生人接他。
+Philby never lets strangers pick him up.
+
+70
+00:07:39,225 --> 00:07:42,069
+我對動物王國非常贖罪。
+I'm very much atone with the animal kingdom.
+
+71
+00:07:42,228 --> 00:07:47,143
+（喵喵聲）有一隻好貓。我知道我知道誰很可愛？誰很可愛？
+(MEOWING) There's a good puss. I know, I know. Who's lovely? Who's lovely?
+
+72
+00:07:48,635 --> 00:07:49,909
+誰...
+Who...
+
+73
+00:07:50,070 --> 00:07:51,071
+(CAT咕嚕聲）
+(CAT PURRING)
+
+74
+00:07:53,573 --> 00:07:57,487
+我們都很可愛。
+We're all lovely.
+
+75
+00:07:59,079 --> 00:08:03,084
+凱特·薩姆納，我們的行為心理學家。
+Kate Sumner, our behavioural psychologist.
+
+76
+00:08:03,249 --> 00:08:04,751
+我聽說過很多關於你的事。
+I've heard a great deal about you.
+
+77
+00:08:04,851 --> 00:08:06,694
+我相信，這是發光的報告。
+Glowing reports, I trust.
+
+78
+00:08:07,420 --> 00:08:08,990
+告訴我，薩姆納女士，
+Tell me, Ms Sumner,
+
+79
+00:08:09,189 --> 00:08:13,262
+行為心理學家到底做什麼？
+what exactly does a behavioural psychologist do?
+
+80
+00:08:13,326 --> 00:08:17,706
+監控可觀察到的行為，以尋找內部心理的跡象。
+Monitor observable behaviour for signs of internal psychology.
+
+81
+00:08:19,199 --> 00:08:20,610
+我們閱讀人們。
+We read people.
+
+82
+00:08:21,601 --> 00:08:26,107
+好吧，我們一定要找個時間聚在一起。我想你會發現我是一個真正引人入勝的人。
+Well, we must get together sometime. I think you'll find me a real page-turner.
+
+83
+00:08:26,840 --> 00:08:27,875
+（咕嚕聲）
+(GRUNTS)
+
+84
+00:08:35,615 --> 00:08:36,685
+啊
+Ah.
+
+85
+00:08:39,719 --> 00:08:43,394
+那麼，飛馬，這種情況。
+So, Pegasus, this situation.
+
+86
+00:08:44,124 --> 00:08:48,630
+前中央情報局特工泰特斯·費舍爾已從香港與我們聯繫。
+Ex-CIA agent Titus Fisher has contacted us from Hong Kong.
+
+87
+00:08:48,962 --> 00:08:51,966
+他掌握了暗殺中國總理的陰謀的情報
+He has intelligence of a plot to assassinate the Chinese Premier
+
+88
+00:08:52,032 --> 00:08:54,069
+在下周的英中會談中。
+at the Anglo-Chinese talks next week.
+
+89
+00:08:55,135 --> 00:08:57,638
+我們需要你去看看他有什麼。
+We need you to go and find out what he's got.
+
+90
+00:08:57,904 --> 00:09:00,817
+好吧，既然如此，飛馬，算我一個。
+Well, in that case, Pegasus, count me in.
+
+91
+00:09:00,907 --> 00:09:01,977
+(CAT YOWLS）
+(CAT YOWLS)
+
+92
+00:09:03,810 --> 00:09:06,814
+特工一號會在樓下等你。
+Agent One will meet you downstairs.
+
+93
+00:09:09,649 --> 00:09:10,719
+（人們笑）
+(PEOPLE LAUGHING)
+
+94
+00:09:10,817 --> 00:09:14,560
+安布羅斯：所以，我只是翻牆，把整個地方炸成了天堂。
+AMBROSE: So, I just scaled the walls, blew the whole place to kingdom come.
+
+95
+00:09:14,654 --> 00:09:18,158
+一個小時後，我坐在酒吧里，手裡拿著一把白俄威士忌。
+An hour later I'm sitting in the bar with a White Russian in my hand.
+
+96
+00:09:18,558 --> 00:09:21,402
+我可以告訴你，他也非常可愛。
+Who was very lovely, too, I can tell you.
+
+97
+00:09:21,494 --> 00:09:22,598
+西蒙
+Simon.
+
+98
+00:09:25,832 --> 00:09:27,277
+你好，強尼！
+Hello, Johnny!
+
+99
+00:09:29,536 --> 00:09:31,038
+西蒙，
+Simon,
+
+100
+00:09:31,504 --> 00:09:33,711
+你看起來很漂亮。但是，你總是這樣做。
+you look wonderful. But, then, you always did.
+
+101
+00:09:34,107 --> 00:09:36,109
+歡迎回來已經多久了？
+Welcome back. How long has it been?
+
+102
+00:09:36,209 --> 00:09:40,419
+我不知道五年三個月零六天之類的。
+I don't know. Five years, three months and six days, or something.
+
+103
+00:09:40,513 --> 00:09:42,015
+當然，莫三比克。
+Of course, Mozambique.
+
+104
+00:09:45,285 --> 00:09:48,198
+那是一場頂部有櫻桃的鬧劇。
+That was a balls-up with a cherry on top.
+
+105
+00:09:48,555 --> 00:09:51,058
+來吧，讓我們把你整理好。
+Come on, let's get you sorted.
+
+106
+00:09:52,225 --> 00:09:54,034
+歡迎來到玩具櫃。
+Welcome to the toy cupboard.
+
+107
+00:10:03,803 --> 00:10:06,545
+我不會把我的號碼留給你。
+I won't leave you my number.
+
+108
+00:10:06,639 --> 00:10:07,743
+你認識帕奇。
+You know Patch.
+
+109
+00:10:07,874 --> 00:10:10,718
+帕奇·夸特梅因，這個人本人。
+Patch Quartermain, the man himself.
+
+110
+00:10:10,810 --> 00:10:11,811
+英語
+English.
+
+111
+00:10:11,911 --> 00:10:13,049
+拜託，別站起來。
+Please, don't get up.
+
+112
+00:10:13,246 --> 00:10:14,486
+沒有機會。
+No chance of that.
+
+113
+00:10:15,381 --> 00:10:16,382
+（金屬叮噹聲）
+(METALLIC CLANGING)
+
+114
+00:10:16,583 --> 00:10:20,087
+測試B-6爆炸布洛克時失去了他們。
+Lost them testing the B-6 exploding brogues.
+
+115
+00:10:20,220 --> 00:10:22,723
+哦，我很抱歉。你好嗎？
+Oh, I'm so sorry. How are you?
+
+116
+00:10:23,389 --> 00:10:24,595
+恐怕一定是這個了。
+Have to be this one, I'm afraid.
+
+117
+00:10:25,558 --> 00:10:28,596
+這個輸給了D-10門鈴。（咯咯笑）
+Lost this to the D-10 doorbell. (CHUCKLES)
+
+118
+00:10:28,728 --> 00:10:32,403
+啊很高興看到你還剩下什麼
+Ah. Well, it's great to see what's left of you
+
+119
+00:10:32,932 --> 00:10:36,846
+（笑）實際上，這很有趣。最高時速60英里，
+(CHUCKLES) This is rather good fun, actually. Top speed of 60 mph,
+
+120
+00:10:36,936 --> 00:10:40,110
+我設法添加了一個奇怪的東西。
+and I've managed to add the odd thing.
+
+121
+00:10:43,910 --> 00:10:45,753
+這邊我沒有一整天的時間。
+This way. I haven't got all day.
+
+122
+00:10:46,513 --> 00:10:47,924
+不要！
+Don't!
+
+123
+00:10:49,516 --> 00:10:51,462
+四分之一：英國人，你能停止干涉嗎？
+QUARTERMAIN: Would you stop meddling, English?
+
+124
+00:10:51,584 --> 00:10:52,995
+她來了
+Here she is.
+
+125
+00:10:53,086 --> 00:10:55,760
+英語：啊，勞斯萊斯幻影。
+ENGLISH: Ah, the Rolls-Royce Phantom.
+
+126
+00:10:56,089 --> 00:10:59,195
+名副其實的汽車界勞斯萊斯。
+Truly the Rolls-Royce of automobiles.
+
+127
+00:10:59,292 --> 00:11:02,865
+裝甲板，所有的花里胡哨。說「Bonnet。"
+Armour plating, all the bells and whistles. Say "Bonnet."
+
+128
+00:11:03,863 --> 00:11:05,638
+- 博內特。- 自動聲音：命令接受。
+- Bonnet. - AUTOMATED VOICE: Command accepted.
+
+129
+00:11:07,300 --> 00:11:09,302
+語音激活僅識別您。
+Voice activation recognises only you.
+
+130
+00:11:10,303 --> 00:11:12,305
+勞斯萊斯已經安裝了他們的一台實驗發動機。
+Rolls has fitted one of their experimental engines.
+
+131
+00:11:12,438 --> 00:11:16,614
+九升V16。隨風而去。
+The nine-litre V16. Goes like the wind.
+
+132
+00:11:17,110 --> 00:11:19,386
+只是安靜一些。
+Only quieter.
+
+133
+00:11:20,446 --> 00:11:21,720
+美了
+Beautiful.
+
+134
+00:11:21,948 --> 00:11:22,983
+四分之一：跟上！
+QUARTERMAIN: Keep up!
+
+135
+00:11:23,449 --> 00:11:25,622
+這是您要帶去香港的東西。
+Here's what you'll be taking to Hong Kong.
+
+136
+00:11:26,486 --> 00:11:28,796
+- 啊是的- 衛星接收器，
+- Ah, yes. - A satellite receiver,
+
+137
+00:11:28,888 --> 00:11:32,131
+跟蹤設備，塞姆特克斯口香糖。
+tracking device, Semtex chewing gum.
+
+138
+00:11:32,225 --> 00:11:33,329
+現在，我剛剛說了什麼？
+Now, what did I just say?
+
+139
+00:11:34,961 --> 00:11:35,962
+（感嘆）
+(EXCLAIMS)
+
+140
+00:11:36,129 --> 00:11:37,164
+（商人笑）
+(TECHNICIANS LAUGHING)
+
+141
+00:11:37,463 --> 00:11:38,533
+（SNICKALAND）
+(SNICKERING)
+
+142
+00:11:38,631 --> 00:11:40,975
+這是新的P-2數字飛鏢槍。
+That's the new P-two digital dart gun.
+
+143
+00:11:41,167 --> 00:11:47,243
+先生們我想提醒大家，軍情七處目前選擇的武器是對話？
+Gentlemen. May I remind you all that MI7's current weapon of choice is dialogue?
+
+144
+00:11:48,174 --> 00:11:50,654
+我們確實喜歡你變得嚴格，飛馬。
+We do love it when you get strict, Pegasus.
+
+145
+00:11:50,810 --> 00:11:51,811
+（咯咯笑）
+(CHUCKLES)
+
+146
+00:11:54,347 --> 00:11:56,657
+English你今晚去香港。
+English, you go to Hong Kong tonight.
+
+147
+00:11:57,317 --> 00:11:58,819
+費舍爾會在那裡與您聯繫。
+Fisher will contact you there.
+
+148
+00:11:59,485 --> 00:12:02,489
+為了確保遵守協議，
+To ensure protocol is observed,
+
+149
+00:12:03,489 --> 00:12:06,026
+我派了一個人和你一起去。
+I'm sending someone with you.
+
+150
+00:12:06,159 --> 00:12:07,194
+塔克特工。
+Agent Tucker.
+
+151
+00:12:11,030 --> 00:12:13,533
+這將是一種榮幸，先生。
+It will be an honour, sir.
+
+152
+00:12:13,666 --> 00:12:16,670
+嗯，有人來拿包就好了。
+Well, it'll be good to have somebody to carry the bags.
+
+153
+00:12:17,437 --> 00:12:21,442
+英國人，你曾經因為這項服務而成為笑柄。
+You made a laughing stock out of this service once, English.
+
+154
+00:12:21,608 --> 00:12:24,350
+在我的眼皮底下不是。清楚'？
+Not on my watch. Clear'?
+
+155
+00:12:24,944 --> 00:12:26,218
+(IN高音）晶瑩剔透，飛馬。
+(IN HIGH-PITCHED VOICE) Crystal clear, Pegasus.
+
+156
+00:12:28,214 --> 00:12:29,522
+（清除喉嚨）
+(CLEARING THROAT)
+
+157
+00:12:32,352 --> 00:12:33,353
+（呻吟）
+(GROANS)
+
+158
+00:12:34,520 --> 00:12:36,397
+就像以前一樣，嗯，約翰尼？
+Just like old times, eh, Johnny?
+
+159
+00:12:36,522 --> 00:12:38,934
+我要去瑞士。你回來後我們再敘敘舊。
+I'm off to Switzerland. Let's catch up when you get back.
+
+160
+00:12:39,025 --> 00:12:41,130
+(IN高音）沒有什麼比這更令我滿意的了，西蒙。
+(IN HIGH-PITCHED VOICE) There's nothing I'd like more, Simon.
+
+161
+00:12:41,694 --> 00:12:43,537
+（英語清喉）
+(ENGLISH CLEARING THROAT)
+
+162
+00:12:44,063 --> 00:12:47,374
+有人看到變聲旅行含片了嗎
+Has anyone seen the voice-changing travel lozenges?
+
+163
+00:12:49,769 --> 00:12:50,873
+呃...
+Um...
+
+164
+00:12:52,105 --> 00:12:55,552
+號號
+No. No.
+
+165
+00:13:19,565 --> 00:13:21,272
+快點，塔克。
+Come on, Tucker.
+
+166
+00:13:27,073 --> 00:13:30,782
+先生，九月前我才21歲。我實際上不被允許進去。
+I'm not 21 till September, sir. I'm not really allowed in.
+
+167
+00:13:30,910 --> 00:13:33,789
+塔克，你是女王陛下特勤局的特工
+Tucker, you're an agent working for Her Majesty's Secret Service.
+
+168
+00:13:33,913 --> 00:13:35,620
+做好你的角色。
+Just act the part.
+
+169
+00:13:48,828 --> 00:13:52,105
+價值一萬美金的，親愛的。
+Ten thousand dollars' worth, please, my lovely.
+
+170
+00:13:53,499 --> 00:13:55,274
+謝謝
+Thank you.
+
+171
+00:13:56,269 --> 00:13:58,340
+請給我一張收據。
+And a receipt, please.
+
+172
+00:14:05,011 --> 00:14:07,321
+小心接觸，塔克。
+Be alert for contact, Tucker.
+
+173
+00:14:07,780 --> 00:14:11,227
+我們正在尋找一名戴眼鏡的中國男子。
+We're looking for a Chinese man in spectacles.
+
+174
+00:14:11,317 --> 00:14:13,160
+先生，您想再喝一杯嗎？
+Would you like another drink, sir?
+
+175
+00:14:15,021 --> 00:14:18,468
+先生，戴眼鏡的中國人。
+Sir, the Chinese man in spectacles.
+
+176
+00:14:20,960 --> 00:14:22,462
+- 再來一杯啤酒。- 別再下注了，拜託。
+- One more beer. - No more bets, please.
+
+177
+00:14:24,297 --> 00:14:26,299
+contact.
+Contact.
+
+178
+00:14:33,806 --> 00:14:34,978
+晚上
+Evening.
+
+179
+00:14:54,727 --> 00:14:57,936
+你祖母病了。
+Your grandmother is sick.
+
+180
+00:14:58,030 --> 00:14:59,168
+什麼？
+What?
+
+181
+00:15:00,166 --> 00:15:03,545
+你祖母病了。
+Your grandmother is sick.
+
+182
+00:15:03,669 --> 00:15:06,673
+好吧，她死了。她就病得這麼嚴重。
+Well, she's dead. That's how sick she is.
+
+183
+00:15:13,212 --> 00:15:14,247
+（GASPS）
+(GASPS)
+
+184
+00:15:17,350 --> 00:15:18,795
+他死了嗎，先生？
+Is he dead, sir?
+
+185
+00:15:18,885 --> 00:15:20,865
+- 是的- （女人尖叫）
+- Yes. -(WOMEN SCREAMING)
+
+186
+00:15:48,748 --> 00:15:50,386
+- 嗨，媽媽。- 女人：怎麼了？
+- Hi, Mum. - WOMAN: What's the matter?
+
+187
+00:15:50,450 --> 00:15:52,259
+不，不。沒關係，不。
+No, no, no, no. Nothing's the matter, no.
+
+188
+00:15:53,419 --> 00:15:56,559
+昨晚我感覺有點奇怪，但現在我沒事了。
+I felt a bit funny last night, but I'm okay now.
+
+189
+00:16:00,293 --> 00:16:01,601
+你給我們帶來了什麼
+So, what have you got for us?
+
+190
+00:16:02,962 --> 00:16:09,072
+密謀殺害中國總理項平的幕後黑手。一個名為Vortex的組織。
+The people behind the plot to kill Xiang Ping, the Chinese Premier. A group called Vortex.
+
+191
+00:16:09,302 --> 00:16:10,406
+從未聽說過他們。
+Never heard of them.
+
+192
+00:16:10,503 --> 00:16:13,074
+付費刺客。那裡最好的。
+Paid assassins. The best there is.
+
+193
+00:16:20,179 --> 00:16:23,285
+拜託，費舍爾，我需要名字，我需要證據!
+Come on, Fisher, I need names, I need evidence!
+
+194
+00:16:28,488 --> 00:16:30,695
+漩渦有秘密武器。
+Vortex has a secret weapon.
+
+195
+00:16:31,257 --> 00:16:32,531
+這是三把鑰匙之一，
+This is one of three keys that,
+
+196
+00:16:32,792 --> 00:16:35,671
+當一起使用時，可以訪問它。
+when used together, gain access to it.
+
+197
+00:16:35,761 --> 00:16:38,799
+沒有這個，漩渦就結束了
+Without this, Vortex is finished
+
+198
+00:16:39,265 --> 00:16:41,302
+你是怎麼拿到它的？
+How did you get hold of it?
+
+199
+00:16:41,367 --> 00:16:43,779
+是我的
+It's mine.
+
+200
+00:16:43,936 --> 00:16:45,176
+對不起？
+I beg your pardon?
+
+201
+00:16:45,471 --> 00:16:48,384
+炫風是我們三個人
+Vortex is three of us.
+
+202
+00:16:52,812 --> 00:16:54,792
+別說了，費舍爾
+ENGLISH: Come off it, Fisher
+
+203
+00:16:54,981 --> 00:17:00,863
+你，一個僱傭殺手？你不能用香蕉砸穀倉的門
+You, a hired assassin? You couldn't hit a barn door with a banana
+
+204
+00:17:01,721 --> 00:17:04,224
+至於漩渦，
+And as for Vortex,
+
+205
+00:17:04,323 --> 00:17:07,065
+顯然你是從一盒洗衣粉上得到這個名字的。
+clearly you got the name off a box of washing powder.
+
+206
+00:17:07,627 --> 00:17:09,368
+漩渦發生在莫三比克。
+Vortex was in Mozambique.
+
+207
+00:17:11,631 --> 00:17:12,701
+什麼？
+What?
+
+208
+00:17:12,865 --> 00:17:15,368
+是嗎？真的嗎？
+Yeah? Really?
+
+209
+00:17:16,402 --> 00:17:19,178
+媽媽？媽媽，媽媽，我得走了。得走了
+Mum? Mum, Mum, I gotta go. Gotta go.
+
+210
+00:17:19,839 --> 00:17:21,716
+費舍爾：那天我們都在那裡，約翰尼男孩。
+FISHER: We were all there that day, Johnny-boy.
+
+211
+00:17:21,908 --> 00:17:23,546
+- 打擾一下。先生! - 什麼？
+- Excuse me. Sir! - What?
+
+212
+00:17:26,579 --> 00:17:27,683
+先生，有一個...
+Sir, there's a...
+
+213
+00:17:28,014 --> 00:17:30,426
+快，快!快點!
+Quick, come on! Come on!
+
+214
+00:17:42,995 --> 00:17:44,668
+夫人，我來幫你。
+Madam, let me help you with that.
+
+215
+00:17:44,864 --> 00:17:47,606
+這裡.是的，我認為你應該騰出該地區。
+Here. Yes, I think you should vacate the area.
+
+216
+00:17:47,700 --> 00:17:50,681
+周圍有一些非常危險的人。
+There are some very dangerous people about.
+
+217
+00:17:50,736 --> 00:17:52,079
+好了
+There we go.
+
+218
+00:17:57,777 --> 00:17:58,847
+（尖叫）
+(SCREAMS)
+
+219
+00:18:00,179 --> 00:18:02,386
+追上她，塔克，追上她!
+Get after her, Tucker, get after her!
+
+220
+00:18:11,591 --> 00:18:13,127
+什麼？
+What?
+
+221
+00:18:26,439 --> 00:18:27,645
+塔克：先生!先生!
+TUCKER: Sir! Sir!
+
+222
+00:18:27,740 --> 00:18:29,413
+在這裡，塔克!
+Over here, Tucker!
+
+223
+00:18:29,475 --> 00:18:30,783
+我失去了她，先生。
+I lost her, sir.
+
+224
+00:18:30,876 --> 00:18:33,117
+看看我發現了什麼。
+Look what I found.
+
+225
+00:18:39,251 --> 00:18:40,423
+塔克：這邊走，先生!這邊!
+TUCKER: This way, sir! This way!
+
+226
+00:18:41,220 --> 00:18:44,463
+你走到街上。我去屋頂。
+You get down to the street. I'll take the roof.
+
+227
+00:19:20,826 --> 00:19:25,673
+王：你不年輕了。但隨著年齡的增長，智慧隨之而來。
+WANG: You are not young. But with age comes wisdom.
+
+228
+00:19:32,972 --> 00:19:34,007
+（叫喊）
+(YELLS)
+
+229
+00:20:42,374 --> 00:20:43,409
+（曼達林說）
+(SPEAKS MAN DARIN)
+
+230
+00:20:46,946 --> 00:20:49,256
+把它交出來，黑猩猩。
+Hand it over, chimp.
+
+231
+00:21:25,818 --> 00:21:28,059
+（電梯音樂播放）
+(ELEVATOR MUSIC PLAYING)
+
+232
+00:21:52,812 --> 00:21:54,519
+快點，塔克。
+Come on, Tucker.
+
+233
+00:21:55,181 --> 00:21:56,285
+我能幫忙嗎？
+Can I help?
+
+234
+00:21:56,348 --> 00:21:58,760
+我以女王陛下的名義徵用這艘船。
+I am commandeering this vessel in the name of Her Majesty.
+
+235
+00:21:59,952 --> 00:22:01,488
+右-0，聯隊指揮官。
+Right-0, Wing Commander.
+
+236
+00:22:02,121 --> 00:22:03,691
+女人：多麼令人興奮啊！
+WOMAN: How exciting!
+
+237
+00:22:21,674 --> 00:22:24,484
+現在，你的毒藥是什麼？我能給你拿點什麼嗎？
+Now, what's your poison? Can I get you something?
+
+238
+00:22:26,312 --> 00:22:28,986
+我們有伏特加、朗姆酒。
+We've got vodka, rum.
+
+239
+00:22:32,284 --> 00:22:34,389
+您的安全是我們的首要任務。
+Your safety is our priority.
+
+240
+00:22:35,120 --> 00:22:38,863
+但您可以通過熟悉這份傳單來幫助我們。
+But you can help us by familiarizing yourself with this leaflet.
+
+241
+00:22:41,493 --> 00:22:45,805
+Crïme de mente，一點波特酒，恐怕僅此而已。
+Crιme de menthe, a smidgen of port, and that's about it, I'm afraid.
+
+242
+00:22:49,501 --> 00:22:50,844
+我是雪莉。
+I'm Shirley.
+
+243
+00:22:51,203 --> 00:22:52,739
+你好，雪莉。
+Hello, Shirley.
+
+244
+00:22:56,375 --> 00:23:00,653
+英語：雪莉，向左一點。謝謝
+ENGLISH: Just a tad to your left, Shirley. Thank you.
+
+245
+00:23:02,014 --> 00:23:03,049
+（雪莉喘氣）
+(SHIRLEY GASPS)
+
+246
+00:23:05,851 --> 00:23:06,886
+（尖叫）
+(SCREAMS)
+
+247
+00:23:42,922 --> 00:23:45,232
+我說，中校！
+I say, Wing Commander!
+
+248
+00:23:45,457 --> 00:23:46,527
+（講普通話）
+(SPEAKING MANDARIN)
+
+249
+00:24:24,630 --> 00:24:27,975
+- 幹得好，長官！打得好！- 就像角鬥士一樣！
+- Well played, sir! Well played! - Just like a gladiator!
+
+250
+00:24:28,734 --> 00:24:30,145
+(ALL感嘆）
+(ALL EXCLAIM)
+
+251
+00:24:40,946 --> 00:24:42,016
+(ALL呻吟）
+(ALL GROANING)
+
+252
+00:24:53,025 --> 00:24:56,029
+快點。把它們舉起來。
+Come on. Put 'em up.
+
+253
+00:24:59,498 --> 00:25:00,602
+（塔克呻吟）
+(TUCKER GROANING)
+
+254
+00:25:22,287 --> 00:25:24,961
+打得好，先生！打得好！
+Well played, sir! Well played!
+
+255
+00:25:45,177 --> 00:25:46,713
+再來點香檳，親愛的。
+More champagne, my lovely.
+
+256
+00:25:46,812 --> 00:25:48,086
+當然可以先生.
+Certainly, sir.
+
+257
+00:25:48,180 --> 00:25:50,421
+塔克「你確定不想要香迪什麼的嗎？」
+Tucker' are you sure you don't want a Shandy or something?
+
+258
+00:25:50,516 --> 00:25:53,827
+先生，我必須完成這份任務報告。
+I have got to finish this mission report, sir.
+
+259
+00:25:53,886 --> 00:25:56,526
+飛馬希望我們一著陸就見到我們。
+And Pegasus wants to see us as soon as we touchdown.
+
+260
+00:25:57,056 --> 00:25:59,434
+任務報告？
+The mission report?
+
+261
+00:25:59,658 --> 00:26:01,865
+哦，拜託，塔克。活一點。
+Oh, come on, Tucker. Live a little.
+
+262
+00:26:02,327 --> 00:26:05,672
+你應該學會品嘗成功。
+You should learn to savour success.
+
+263
+00:26:05,731 --> 00:26:07,506
+努力工作，
+Work hard,
+
+264
+00:26:08,434 --> 00:26:11,506
+努力玩。不是嗎.
+play hard. Isn't that right...
+
+265
+00:26:12,738 --> 00:26:13,842
+芭芭拉？
+Barbara?
+
+266
+00:26:31,056 --> 00:26:33,593
+漩渦結束了
+Vortex is finished
+
+267
+00:26:34,359 --> 00:26:36,032
+但更好的是，
+But better still,
+
+268
+00:26:36,095 --> 00:26:39,804
+多年來，我相信莫三比克發生的事情是我的錯。
+for years I believed what happened in Mozambique was my fault.
+
+269
+00:26:40,766 --> 00:26:44,737
+現在我意識到這只是我的部分錯。
+Now I realise it was only partly my fault.
+
+270
+00:26:45,370 --> 00:26:47,873
+莫三比克發生了什麼？
+What did happen in Mozambique?
+
+271
+00:26:59,084 --> 00:27:03,897
+不好意思先生我們即將著陸。我可以幫你把它放在頭頂上嗎？
+Excuse me, sir. We're coming in to land. Can I stow that overhead for you?
+
+272
+00:27:03,956 --> 00:27:05,162
+當然可以.
+Certainly.
+
+273
+00:27:07,726 --> 00:27:10,935
+先生，我不認為他是「蘇珊」。"
+Sir, I don't think he's a "Susan."
+
+274
+00:27:11,296 --> 00:27:14,334
+但你不是語言學家，對吧，塔克？
+But then you're not a linguist, are you, Tucker'?
+
+275
+00:27:14,433 --> 00:27:18,643
+不是「Susan」，而是「Shooshan」。"
+It's not "Susan," it's "Shoooshan."
+
+276
+00:27:18,804 --> 00:27:23,184
+來自新州地區，除非我搞錯了。
+From the Xinzhou region, unless I'm very much mistaken.
+
+277
+00:27:24,076 --> 00:27:25,783
+謝謝你，Shooshan。
+Thank you, Shoooshan.
+
+278
+00:27:40,425 --> 00:27:43,133
+外交大臣。
+Foreign Secretary.
+
+279
+00:27:43,195 --> 00:27:46,369
+我希望你能給我們帶來一些東西，英國人。
+I hope you've got something for us, English.
+
+280
+00:27:46,465 --> 00:27:48,604
+總理非常擔心。
+The Prime Minister is extremely concerned.
+
+281
+00:27:48,667 --> 00:27:50,806
+英語：他完全有理由這樣做。
+ENGLISH: He has every reason to be so.
+
+282
+00:27:51,136 --> 00:27:54,208
+有人密謀刺殺中國總理。
+There is a plot to kill the Chinese Premier.
+
+283
+00:27:54,306 --> 00:27:58,812
+由一群名為「漩渦」的無情刺客策劃。
+Masterminded by a group of ruthless assassins called Vortex.
+
+284
+00:27:59,811 --> 00:28:00,949
+天啊
+Good Lord.
+
+285
+00:28:01,013 --> 00:28:04,017
+然而，危險已經避免。
+The danger, however, has been averted.
+
+286
+00:28:04,983 --> 00:28:08,362
+現在我們有了這個。
+Now that we have this.
+
+287
+00:28:14,626 --> 00:28:16,697
+- 英語？- 現在，我知道你要說什麼，
+- English? - Now, I know what you're going to say,
+
+288
+00:28:17,296 --> 00:28:20,300
+這是一個相當小的物體
+it's a pretty small object
+
+289
+00:28:21,733 --> 00:28:25,909
+嗯，往往是小事才能發揮最大的作用。
+Well, it's often the little things that pack the biggest punch.
+
+290
+00:28:26,004 --> 00:28:29,679
+- 畢竟，大衛用鵝卵石殺死了歌利亞。- 先生.
+- After all, David killed Goliath with a pebble. - Sir.
+
+291
+00:28:30,542 --> 00:28:35,855
+強大的漩渦被我擁有這把小鑰匙殺死了。
+The mighty Vortex has been slain by my possession of this small key.
+
+292
+00:29:00,372 --> 00:29:02,613
+Shooshan。
+Shoooshan.
+
+293
+00:29:03,875 --> 00:29:05,877
+Susan.
+Susan.
+
+294
+00:29:09,681 --> 00:29:12,252
+我們明白了，但費舍爾說話了。
+We got it, but Fisher talked.
+
+295
+00:29:14,920 --> 00:29:18,094
+明白我們會討論英語。
+Understood. We'll deal with English.
+
+296
+00:29:21,560 --> 00:29:24,439
+你還有一些清潔工作要做。
+You've got some more cleaning to do.
+
+297
+00:29:26,632 --> 00:29:28,873
+媽媽，媽媽！雷科先生來了！
+Mummy, Mummy! Mr Rhubarb's here!
+
+298
+00:29:29,701 --> 00:29:33,945
+伊茲，親愛的，你為什麼不帶他進溫室呢？
+Izzie, darling, why don't you show him into the conservatory?
+
+299
+00:29:34,039 --> 00:29:35,211
+我一會兒就來。
+I'll be with you in just a minute.
+
+300
+00:29:35,274 --> 00:29:37,811
+好吧快點，快點，我們走！
+Okay. Come on, come on, let's go!
+
+301
+00:29:37,909 --> 00:29:39,820
+魯巴布先生：我們可以嗎？伊茲：快點，雷科先生
+MR RHUBARB: Shall we? IZZIE: Hurry up, Mr Rhubarb
+
+302
+00:29:40,245 --> 00:29:44,455
+也許當你找到你的鑰匙時，你會給我打電話。
+Perhaps when you've found your key, you'll give me a call.
+
+303
+00:29:44,549 --> 00:29:48,554
+飛馬：我很抱歉，外交大臣。我希望能給你更多。
+PEGASUS: I'm very sorry, Foreign Secretary. I had hoped to have more for you.
+
+304
+00:29:50,155 --> 00:29:51,964
+英語：哦，天哪。
+ENGLISH: Oh, God.
+
+305
+00:29:53,992 --> 00:29:55,062
+（咕嚕聲）
+(GRUNTING)
+
+306
+00:29:59,898 --> 00:30:01,639
+（真空吸塵器呼嘯聲）
+(VACUUM CLEANER WHIRRING)
+
+307
+00:30:23,955 --> 00:30:25,935
+飛馬！我抓住她了！
+Pegasus! I've got her!
+
+308
+00:30:26,625 --> 00:30:27,695
+來吧，你這個女巫。
+Come on, you witch.
+
+309
+00:30:27,793 --> 00:30:28,828
+英語？
+English?
+
+310
+00:30:28,927 --> 00:30:32,465
+她在香港！她就是兇手！
+She was in Hong Kong! She's the killer!
+
+311
+00:30:32,597 --> 00:30:34,099
+她是我媽媽！
+She's my mother!
+
+312
+00:30:36,601 --> 00:30:37,841
+她不能兩者兼而有之嗎？
+Couldn't she be both?
+
+313
+00:30:40,772 --> 00:30:41,807
+（感嘆）
+(EXCLAIMS)
+
+314
+00:30:42,441 --> 00:30:44,819
+媽媽，媽媽，你還好嗎？
+Mummy, Mummy, are you all right?
+
+315
+00:30:45,777 --> 00:30:47,814
+我給你倒杯茶。
+Let me get you a cup of tea.
+
+316
+00:30:50,816 --> 00:30:53,456
+- 你會沒事的，媽媽。- 那人是誰？
+- You'll be fine, Mummy. - Who was that man?
+
+317
+00:30:54,019 --> 00:30:58,331
+是的，我想一杯茶，這就是所需要的。
+Yeah, I think a cup of tea, that's what's required.
+
+318
+00:31:03,628 --> 00:31:06,734
+飛馬，我真的非常抱歉。
+Pegasus, I am truly, truly sorry.
+
+319
+00:31:06,832 --> 00:31:09,676
+別向我道歉。向她道歉。
+Don't apologise to me. Apologise to her.
+
+320
+00:31:21,380 --> 00:31:26,989
+帕加索斯夫人，我的歉意還不夠。
+I cannot apologise enough, Mrs Pegasus.
+
+321
+00:31:28,220 --> 00:31:31,667
+恐怕這只是一個簡單的身份錯誤案例。
+It was a simple case of mistaken identity, I'm afraid.
+
+322
+00:31:32,391 --> 00:31:33,836
+現在，我完全明白了
+Now, I completely understand
+
+323
+00:31:33,892 --> 00:31:35,838
+你有多沮喪，但我希望也許.
+how upset you are, but I was hoping perhaps...
+
+324
+00:31:41,833 --> 00:31:42,903
+塔克：先生！
+TUCKER: Sir!
+
+325
+00:31:43,235 --> 00:31:47,615
+塔克！就是她！是來自香港的殺手！
+Tucker! That's her! It's the killer from Hong Kong!
+
+326
+00:31:47,706 --> 00:31:50,448
+- 不，不是她，先生。- 是的！這次真的是她！
+- No, it's not her, sir. - It is! This time it's really her!
+
+327
+00:31:50,542 --> 00:31:53,523
+- 不是她，先生！- 是的，是的！
+- It's not her, sir! - Yes, it is!
+
+328
+00:32:01,019 --> 00:32:02,362
+英語：讓路！
+ENGLISH: Make way!
+
+329
+00:32:02,854 --> 00:32:04,197
+先生.
+Sir.
+
+330
+00:32:05,257 --> 00:32:07,362
+你這個殺人的老太婆！
+You murderous crone!
+
+331
+00:32:09,528 --> 00:32:12,031
+奶奶！他在做什麼？
+IZZIE: Granny! What's he doing?
+
+332
+00:32:12,764 --> 00:32:14,072
+英語：Take that！還有那個
+ENGLISH: Take that! And that!
+
+333
+00:32:15,867 --> 00:32:17,710
+伊茲：嘿！別說了
+IZZIE: Hey! Stop it.
+
+334
+00:32:18,370 --> 00:32:19,405
+（孩子們尖叫）
+(CHILDREN SCREAMING)
+
+335
+00:32:20,205 --> 00:32:21,240
+英語！
+English!
+
+336
+00:32:22,240 --> 00:32:24,720
+這次我抓到她了，飛馬！
+I've got her this time, Pegasus!
+
+337
+00:32:25,544 --> 00:32:29,082
+這就是為Vortex工作的女巫！
+This is the witch who works for Vortex!
+
+338
+00:32:29,214 --> 00:32:31,592
+還想再吃點什麼嗎？你這個老女巫？
+Want any more' you old hag?
+
+339
+00:32:31,716 --> 00:32:33,457
+- 英語！- 奶奶！
+- English! - Granny!
+
+340
+00:32:44,062 --> 00:32:46,668
+你在外交大臣面前羞辱我，
+You humiliate me in front of the Foreign Secretary,
+
+341
+00:32:46,765 --> 00:32:50,235
+你失去了我們在漩渦上的唯一線索，然後你試圖殺死我的母親!
+you lose our only lead on Vortex, and then you try and kill my mother!
+
+342
+00:32:51,303 --> 00:32:52,577
+兩次!
+Twice!
+
+343
+00:32:53,572 --> 00:32:57,110
+飛馬，我們又有了線索。漩渦在莫三比克!
+Pegasus, we have another lead. Vortex was in Mozambique!
+
+344
+00:32:57,242 --> 00:33:00,451
+他們對錢巴爾總統的死負有責任!
+They were responsible for the death of President Chambal!
+
+345
+00:33:00,579 --> 00:33:04,584
+不!你對錢巴爾總統的死負有責任。
+No! You were responsible for the death of President Chambal.
+
+346
+00:33:08,420 --> 00:33:09,455
+（孩子們笑）
+(CHILDREN LAUGH)
+
+347
+00:33:16,294 --> 00:33:19,298
+好吧，你確實讓雷科先生與他的錢展開了競爭。
+Well, you certainly gave Mr Rhubarb a run for his money.
+
+348
+00:33:21,166 --> 00:33:25,774
+儘管如此，至少我們知道Vortex在莫三比克。
+Still, at least we know Vortex was in Mozambique.
+
+349
+00:33:27,439 --> 00:33:28,713
+當你告訴飛馬時，
+When you told Pegasus,
+
+350
+00:33:28,807 --> 00:33:32,016
+您顯示了某人說實話的所有四個指標。
+you displayed all four indicators of someone telling the truth.
+
+351
+00:33:40,285 --> 00:33:41,992
+薩默：這是一個面部動作編碼系統。
+SUMNER: This is a facial action coding system.
+
+352
+00:33:43,622 --> 00:33:46,159
+它的高速攝像機記錄微表情，
+Its high-speed cameras record microexpressions,
+
+353
+00:33:46,291 --> 00:33:47,827
+肉眼看不見
+invisible to the naked eye.
+
+354
+00:33:47,959 --> 00:33:50,166
+它能探測到我們所說的情感泄露。
+It detects what we call emotional leakage.
+
+355
+00:33:50,295 --> 00:33:54,175
+薩姆納女士我是個訓練有素的探員我不"泄密。"
+Ms Sumner, I'm a trained agent. I don't "leak."
+
+356
+00:33:54,566 --> 00:33:57,308
+我想帶你回莫三比克。
+I want to take you back to Mozambique.
+
+357
+00:33:57,502 --> 00:33:58,572
+（嗶聲）
+(BEEPING)
+
+358
+00:33:58,670 --> 00:34:00,411
+這真的有必要嗎？
+Is that really necessary?
+
+359
+00:34:02,741 --> 00:34:03,981
+薩默：看看這個。
+SUMNER: Take a look at this.
+
+360
+00:34:05,744 --> 00:34:07,917
+電視上的薩默：我想帶你回莫三比克。
+SUMNER ON TV: I want to take you back to Mozambique.
+
+361
+00:34:10,749 --> 00:34:12,387
+薩姆納：在那裡。
+SUMNER: There.
+
+362
+00:34:12,484 --> 00:34:14,657
+我們能稱之為泄漏嗎？
+Could we call that leakage?
+
+363
+00:34:14,986 --> 00:34:19,332
+現在，打球。我在冒險下班後還呆在這裡。
+Now, play ball. I'm taking a risk being here after hours.
+
+364
+00:34:19,925 --> 00:34:23,202
+如果Vortex在莫三比克，也許你看到了一些東西。
+If Vortex was in Mozambique, perhaps you saw something.
+
+365
+00:34:23,328 --> 00:34:26,207
+我要用催眠帶你回到那裡。
+I'm going to take you back there using hypnosis.
+
+366
+00:34:26,331 --> 00:34:29,778
+得了吧別再跟我說新時代的胡言亂語了。
+Oh, please. Spare me the new age mumbo jumbo.
+
+367
+00:34:29,868 --> 00:34:32,872
+英格利希先生'請。我是專業人士。
+Mr English' please. I'm a professional.
+
+368
+00:34:33,004 --> 00:34:34,415
+我不會只是打個響指
+I'm not going to just snap my fingers
+
+369
+00:34:34,506 --> 00:34:38,352
+讓你說出你腦海中浮現的第一件事。
+and make you say the first thing that comes into your head.
+
+370
+00:34:38,443 --> 00:34:39,945
+豐滿的枕頭。
+Plump pillows.
+
+371
+00:34:40,045 --> 00:34:41,718
+打擾一下？
+Excuse me?
+
+372
+00:34:41,846 --> 00:34:45,589
+聰明的頭腦。漂亮的臉蛋。
+Brilliant mind. Beautiful face.
+
+373
+00:34:45,684 --> 00:34:47,027
+不可思議了
+Incredible.
+
+374
+00:34:47,686 --> 00:34:50,690
+而且完全超出了我的範圍。
+And completely out of my league.
+
+375
+00:34:53,124 --> 00:34:54,467
+嗯.
+Mmm.
+
+376
+00:34:56,528 --> 00:34:59,907
+我想帶你回莫三比克。
+I'd like to take you back to Mozambique.
+
+377
+00:35:04,869 --> 00:35:07,713
+告訴我發生了什麼事，約翰尼。你在哪裡？
+Tell me what's happening, Johnny. Where are you?
+
+378
+00:35:08,807 --> 00:35:11,651
+英語：錢巴爾總統就職日。
+ENGLISH: President Chambal's inauguration day.
+
+379
+00:35:12,310 --> 00:35:15,052
+薩默：是的，你是安全主管。
+SUMNER: Yes, you're head of security.
+
+380
+00:35:17,716 --> 00:35:19,753
+英語：一切都進展順利。
+ENGLISH: Everything's going perfectly.
+
+381
+00:35:19,884 --> 00:35:22,057
+今天我們爬山!
+Today we climb the mountain!
+
+382
+00:35:22,220 --> 00:35:23,995
+瑪德琳：（耳語）英格利什特工。
+MADELEINE: (WHISPERING) Agent English.
+
+383
+00:35:26,424 --> 00:35:29,894
+尚博爾：人民已經發聲，信息很明確。
+CHAMBAL: The people have spoken, and the message is clear.
+
+384
+00:35:31,262 --> 00:35:33,401
+和平與繁榮的未來!
+A future of peace and prosperity!
+
+385
+00:35:33,498 --> 00:35:36,672
+備用電源已被切斷。
+The backup electrical supply has been cut.
+
+386
+00:35:38,903 --> 00:35:41,941
+不，還沒有。它已被關閉。
+No, it hasn't. It's been turned off.
+
+387
+00:35:43,908 --> 00:35:45,945
+你知道如何打開它嗎？
+Do you know how to turn it on?
+
+388
+00:35:47,779 --> 00:35:49,918
+我應該回去了。
+I should be getting back.
+
+389
+00:35:51,249 --> 00:35:54,253
+嗯，這樣的操作總是很困難的。
+Well, operations like this are always difficult.
+
+390
+00:35:54,352 --> 00:35:56,423
+但當你得到結果時，你會非常滿意。
+But it's very satisfying when you get a result.
+
+391
+00:35:56,521 --> 00:35:59,331
+總統的手中再安全不過了。
+The President couldn't be in safer hands.
+
+392
+00:35:59,424 --> 00:36:01,961
+未來屬於莫三比克！
+The future belongs to Mozambique!
+
+393
+00:36:02,927 --> 00:36:04,099
+謝謝
+Thank you.
+
+394
+00:36:04,362 --> 00:36:05,534
+- （槍聲）-（人們尖叫）
+-(GUNSHOTS) -(PEOPLE SCREAMING)
+
+395
+00:36:05,630 --> 00:36:07,940
+煙花已經開始了。
+The fireworks have begun.
+
+396
+00:36:08,933 --> 00:36:11,140
+自由和慶祝的聲音。
+The sound of freedom and celebration.
+
+397
+00:36:12,971 --> 00:36:14,473
+（克萊蒙）
+(CLAMOURING)
+
+398
+00:36:18,777 --> 00:36:23,658
+別激動，強尼。容易.回去在按摩浴缸之前，你看到了什麼？
+Easy, Johnny. Easy. Go back. Before the Jacuzzi, what did you see?
+
+399
+00:36:29,287 --> 00:36:30,789
+英語：是的。
+ENGLISH: Yes.
+
+400
+00:36:31,823 --> 00:36:33,166
+費希爾
+Fisher.
+
+401
+00:36:34,993 --> 00:36:37,303
+和另外兩個人在露台上。
+On the terrace with two others.
+
+402
+00:36:37,395 --> 00:36:41,468
+薩姆納：是的。那天，Vortex的三名成員都在場。
+SUMNER: Yes. All three members of Vortex were there that day.
+
+403
+00:36:41,566 --> 00:36:44,911
+你能看到誰？約翰尼，你能看到誰？
+Who can you see? Who can you see, Johnny?
+
+404
+00:36:47,739 --> 00:36:50,686
+英語：Artem Karlenko。
+ENGLISH: Artem Karlenko.
+
+405
+00:36:53,978 --> 00:36:56,481
+飛馬：Artem Karlenko，雙重間諜。
+PEGASUS: Artem Karlenko, double agent.
+
+406
+00:36:56,581 --> 00:36:59,323
+在莫斯科被軍情七處招募
+Recruited by MI7 in Moscow.
+
+407
+00:36:59,584 --> 00:37:02,656
+因為殺人的嗜好威脅到了他的身份而退休。
+Retired after his penchant for killing people threatened his cover.
+
+408
+00:37:03,588 --> 00:37:05,659
+五年前他出現在這裡
+Five years ago, he turned up here
+
+409
+00:37:06,324 --> 00:37:08,326
+謝爾蓋·普多夫金
+as Sergei Pudovkin.
+
+410
+00:37:08,426 --> 00:37:10,201
+有錢，非常有錢。
+Rich, very rich.
+
+411
+00:37:10,328 --> 00:37:12,399
+Oakwood高爾夫俱樂部的會員，
+A member of the exclusive Oakwood Golf Club,
+
+412
+00:37:12,497 --> 00:37:13,874
+你會在那裡見到他
+which is where you'll be meeting him.
+
+413
+00:37:13,998 --> 00:37:16,672
+他在比洞賽，先生。
+He's in a match play competition, sir.
+
+414
+00:37:16,768 --> 00:37:18,679
+我讓你成為他今天的對手。
+I'm making you his opponent for the day.
+
+415
+00:37:22,240 --> 00:37:25,016
+完成了，先生。您已登記為彼得·亞當斯先生。
+Done it, sir. You're booked in as Mr Peter Adams.
+
+416
+00:37:27,612 --> 00:37:29,091
+謝謝你，塔克。
+Thank you, Tucker.
+
+417
+00:37:30,248 --> 00:37:35,027
+如果卡連科是漩渦，我希望你把他帶進來。活著
+If Karlenko is Vortex, I want you to bring him in. Alive.
+
+418
+00:38:00,478 --> 00:38:02,480
+普西金先生？
+Mr Pussykin?
+
+419
+00:38:02,881 --> 00:38:06,624
+普多夫金。你一定是先生
+Pudovkin. And you must be Mr
+
+420
+00:38:09,053 --> 00:38:10,054
+呃...
+Um...
+
+421
+00:38:10,822 --> 00:38:12,392
+亞當斯
+Adams.
+
+422
+00:38:12,724 --> 00:38:15,227
+漂亮的車，亞當斯先生。
+Beautiful car, Mr Adams.
+
+423
+00:38:15,560 --> 00:38:17,130
+啊，羅伊斯。
+Ah, the Royce.
+
+424
+00:38:17,228 --> 00:38:18,298
+自動聲音：準備好了，先生。
+AUTOMATED VOICE: Ready, sir.
+
+425
+00:38:19,063 --> 00:38:20,235
+謝謝
+Thank you.
+
+426
+00:38:20,899 --> 00:38:22,401
+我們可以嗎？
+Shall we?
+
+427
+00:38:23,067 --> 00:38:24,239
+走吧
+Let's go.
+
+428
+00:38:24,302 --> 00:38:25,747
+自動聲音：命令接受。
+AUTOMATED VOICE: Command accepted.
+
+429
+00:38:27,138 --> 00:38:30,483
+那麼，亞當斯先生，您從事哪一行？
+So, what line of business are you in, Mr Adams?
+
+430
+00:38:30,575 --> 00:38:31,747
+普多夫金。
+Pudovkin.
+
+431
+00:38:32,644 --> 00:38:35,318
+抱歉是的，我是亞當斯先生，你是..
+Sorry. Yes, I'm Mr Adams, and you're Mr...
+
+432
+00:38:35,413 --> 00:38:37,916
+無論你說你是誰
+Whoever you said you were
+
+433
+00:38:38,016 --> 00:38:39,927
+- 好吧... - 停下來！
+- Well... - Stop!
+
+434
+00:38:42,754 --> 00:38:45,928
+抱歉，我以為我忘記了一些東西。
+Sorry, I thought I had forgotten something.
+
+435
+00:39:12,350 --> 00:39:13,795
+手套，先生？
+Glove, sir'?
+
+436
+00:39:15,286 --> 00:39:17,129
+塔克，我可能對高爾夫知之甚少，
+I may not know much about golf, Tucker,
+
+437
+00:39:17,188 --> 00:39:19,725
+但我知道如何握住球棒。
+but I know how to hold the bat.
+
+438
+00:39:46,217 --> 00:39:47,662
+開槍了，先生。
+Shot, sir.
+
+439
+00:40:01,933 --> 00:40:05,403
+英語：那麼，普迪金先生，您從事什麼行業？
+ENGLISH: So, what line of business are you in, Mr Puddykin?
+
+440
+00:40:05,503 --> 00:40:08,575
+卡連科：我通過搬家生意賺了錢。
+KARLENKO: I made my money in the removals business.
+
+441
+00:40:10,742 --> 00:40:15,191
+我的一個朋友在一家搬家公司有股份。泰特斯·費舍爾。
+A friend of mine had shares in a removals business. Titus Fisher.
+
+442
+00:40:15,246 --> 00:40:17,954
+你一點都沒見過他？
+You haven't come across him at all?
+
+443
+00:40:18,917 --> 00:40:22,126
+我警告你，亞當斯先生，不要誤入叢林。
+I warn you, Mr Adams, not to stray into the rough.
+
+444
+00:40:22,620 --> 00:40:25,032
+你進去了，可能永遠不會出來。
+You get in there, you might never come out.
+
+445
+00:40:25,089 --> 00:40:27,194
+我會記住這一點的，普迪金先生。
+I'll bear that in mind, Mr Puddykin.
+
+446
+00:40:27,292 --> 00:40:30,102
+普多夫金。求你了
+Pudovkin. Please.
+
+447
+00:40:35,199 --> 00:40:36,200
+(BALL HITS）
+(BALL HITS)
+
+448
+00:40:36,367 --> 00:40:37,437
+(MAN咕嚕聲）
+(MAN GRUNTS)
+
+449
+00:40:43,942 --> 00:40:45,216
+開槍！
+Shot!
+
+450
+00:40:46,077 --> 00:40:48,717
+事實上，我的朋友費舍爾也是如此。
+As was my friend Fisher, actually.
+
+451
+00:40:49,948 --> 00:40:51,655
+在後面
+In the back.
+
+452
+00:40:53,818 --> 00:40:55,820
+是他的清潔工乾的。
+By his cleaner, of all people.
+
+453
+00:41:02,894 --> 00:41:05,101
+但他們沒拿走多少。
+But they didn't take much.
+
+454
+00:41:05,763 --> 00:41:06,833
+只有一把鑰匙
+Just a key
+
+455
+00:41:14,772 --> 00:41:16,479
+休息，從左到右，我想。
+Break, left to right, I think.
+
+456
+00:41:16,574 --> 00:41:17,780
+謝謝
+Thank you.
+
+457
+00:41:18,142 --> 00:41:19,177
+（俄語）
+(SPEAKS RUSSIAN)
+
+458
+00:41:38,096 --> 00:41:39,131
+（咕嚕聲）
+(GRUNTS)
+
+459
+00:41:41,265 --> 00:41:42,767
+（口吃）在樹林裡。
+(STAMMERING) In the trees.
+
+460
+00:41:46,704 --> 00:41:48,183
+來吧
+Come on.
+
+461
+00:41:48,539 --> 00:41:50,109
+（卡連科呻吟）
+(KARLENKO MOANING)
+
+462
+00:41:50,174 --> 00:41:52,620
+- 天啊- 他不能死。他不能死。
+- Oh, my God. - He can't die. He mustn't die.
+
+463
+00:41:52,677 --> 00:41:54,714
+英語：讓我們把他帶出去。快點！來吧
+ENGLISH: Let's get him out of here. Come on! Come on.
+
+464
+00:41:59,017 --> 00:42:00,121
+塔克：他看起來不太好，先生。
+TUCKER: He's not looking good, sir.
+
+465
+00:42:01,319 --> 00:42:04,892
+我們要帶你去看醫生。你會沒事的
+We're getting you to a doctor. You'll be fine.
+
+466
+00:42:06,724 --> 00:42:08,362
+先生，您確實知道如何駕駛這些嗎？
+You do know how to fly these, sir?
+
+467
+00:42:08,459 --> 00:42:10,700
+- 這是基礎訓練的一部分。- 好.
+- It was part of basic training. - Good.
+
+468
+00:42:10,795 --> 00:42:12,638
+就像騎自行車一樣。
+It's just like riding a bike.
+
+469
+00:42:14,632 --> 00:42:16,168
+（塔克大喊）
+(TUCKER YELLING)
+
+470
+00:42:18,870 --> 00:42:21,476
+是的我都想起來了。
+Yes. It's all coming back to me.
+
+471
+00:42:22,306 --> 00:42:24,081
+（塔克驚呼）
+(TUCKER EXCLAIMING)
+
+472
+00:42:43,261 --> 00:42:47,266
+這是祖魯祖魯探戈直升機高爾夫酒店。
+This is helicopter Golf Hotel Zulu Zulu Tango.
+
+473
+00:42:47,365 --> 00:42:50,778
+船上有一名傷員。請求最近的醫院指導。
+We have a casualty on board. Request guidance to nearest hospital.
+
+474
+00:42:50,868 --> 00:42:52,176
+廣播中的男人：你的確切位置在哪裡？
+MAN ON RADIO: Where's your exact location?
+
+475
+00:42:52,236 --> 00:42:53,613
+我們的位置？地點？
+Our location? Location?
+
+476
+00:42:54,238 --> 00:42:58,050
+她發射了導航系統。等等
+She shot out the navigation system. Hang on.
+
+477
+00:43:05,116 --> 00:43:06,186
+(CAR HONING）
+(CAR HONKING)
+
+478
+00:43:08,586 --> 00:43:11,430
+- Runstock。- 我們的地點是Runstock。
+- Runstock. - Our location is Runstock.
+
+479
+00:43:11,522 --> 00:43:12,626
+廣播中的男人：你的高度是多少？
+MAN ON RADIO: What is your altitude?
+
+480
+00:43:12,723 --> 00:43:14,600
+我們的高度是多少？
+What's our altitude?
+
+481
+00:43:16,427 --> 00:43:18,464
+大約18英寸。
+About 18 inches.
+
+482
+00:43:19,097 --> 00:43:21,577
+餵？餵？
+Hello? Hello?
+
+483
+00:43:24,302 --> 00:43:26,248
+抱歉我就搬家。
+Sorry. I'll just move.
+
+484
+00:43:28,239 --> 00:43:29,877
+塔克：現在怎麼辦，先生？
+TUCKER: What now, sir'?
+
+485
+00:43:29,941 --> 00:43:33,548
+英語：我們必須堅持走路。讓我們跟隨1328。
+ENGLISH: We'll have to stick to the road. Let's follow the 1328.
+
+486
+00:43:33,611 --> 00:43:35,147
+丁厄姆肯定有一家醫院。
+There's bound to be a hospital in Dingham.
+
+487
+00:43:41,285 --> 00:43:42,389
+（卡連科呻吟）
+(KARLENKO GROANING)
+
+488
+00:43:42,453 --> 00:43:44,057
+照顧他，塔克。照顧他。
+Look after him, Tucker. Look after him.
+
+489
+00:43:47,925 --> 00:43:48,960
+(CAR HONING）
+(CAR HONKING)
+
+490
+00:43:50,928 --> 00:43:53,738
+- 我想我們要失去他了，先生。- 我們不能失去他，塔克。
+- I think we're losing him, sir. - We can't lose him, Tucker.
+
+491
+00:43:53,798 --> 00:43:57,439
+他是我們唯一的線索。嘗試其他東西。
+He's our only lead. Try something else.
+
+492
+00:44:03,074 --> 00:44:06,578
+塔克：（唱歌）不要放棄我們，寶貝
+TUCKER: (SINGING) Don't give up on us, baby
+
+493
+00:44:06,644 --> 00:44:12,651
+天知道我們已經走了這麼遠
+Lord knows we've come this far
+
+494
+00:44:13,284 --> 00:44:14,922
+（語音）
+(VOCALISING)
+
+495
+00:44:17,588 --> 00:44:23,834
+雙方：（唱歌）我們是天使和夢想家
+BOTH: (SINGING) We are The angel and the dreamer
+
+496
+00:44:24,262 --> 00:44:26,037
+(BOTH發聲）
+(BOTH VOCALISING)
+
+497
+00:44:27,365 --> 00:44:30,175
+不要'！放棄我們我知道
+Don'! give up on us, I know
+
+498
+00:44:30,768 --> 00:44:34,272
+我們還是可以挺過去的
+We could still come through
+
+499
+00:44:42,813 --> 00:44:44,622
+(MEN尖叫）
+(MEN SCREAMING)
+
+500
+00:44:50,154 --> 00:44:53,192
+看，先生！跟著那輛救護車！
+TUCKER: Look, sir! Follow that ambulance!
+
+501
+00:44:53,291 --> 00:44:54,793
+好主意.
+Good idea.
+
+502
+00:45:05,403 --> 00:45:07,178
+塔克：先生。先生，快點。
+TUCKER: Sir. Sir, quickly.
+
+503
+00:45:10,741 --> 00:45:13,187
+卡倫科。卡連科！
+Karlenko. Karlenko!
+
+504
+00:45:20,384 --> 00:45:22,091
+第二把鑰匙。
+The second key.
+
+505
+00:45:23,654 --> 00:45:28,569
+漩渦是克格勃……
+Vortex is KGB...
+
+506
+00:45:29,427 --> 00:45:31,998
+- 是的- 中情局
+- Yes. - CIA.
+
+507
+00:45:35,233 --> 00:45:37,577
+是的？是的？
+Yes? Yes?
+
+508
+00:45:42,073 --> 00:45:43,552
+軍情七處。
+MI7.
+
+509
+00:45:52,183 --> 00:45:57,132
+難以置信軍情七處的一隻鼴鼠。
+Unbelievable. A vole in MI7.
+
+510
+00:45:59,757 --> 00:46:01,566
+一隻鼴鼠，先生。
+A mole, sir.
+
+511
+00:46:02,526 --> 00:46:03,869
+什麼？
+What?
+
+512
+00:46:04,295 --> 00:46:06,468
+軍情七處有內奸。
+There's a mole in MI7.
+
+513
+00:46:07,632 --> 00:46:09,703
+有鼴鼠和鼴鼠嗎？
+There's a mole and a vole?
+
+514
+00:46:10,301 --> 00:46:13,748
+不先生有鼴鼠，不是鼴鼠。
+No, sir. There's a mole, not a vole.
+
+515
+00:46:14,472 --> 00:46:16,918
+好吧，我不同意。肯定有一隻鼴鼠。
+Well, I disagree. There's certainly a vole.
+
+516
+00:46:16,974 --> 00:46:18,749
+我的意思是，我們知道這麼多。
+I mean, we know that much.
+
+517
+00:46:18,809 --> 00:46:22,416
+但你說的是可能也有內奸。
+But what you're saying is there might be a mole as well.
+
+518
+00:46:23,080 --> 00:46:24,150
+（行動電話鈴聲）
+(MOBILE PHONE CHIMES)
+
+519
+00:46:24,248 --> 00:46:25,454
+飛馬座。
+Pegasus.
+
+520
+00:46:26,917 --> 00:46:30,626
+軍情七處正在與首相會面。
+There's a meeting at MI7 with the Prime Minister.
+
+521
+00:46:36,227 --> 00:46:40,004
+這裡再次，眼睛向下並向左，表示異議。
+And here again, eyes down and to the left, indicating dissent.
+
+522
+00:46:40,097 --> 00:46:42,338
+對向平來說，眼睛是最重要的。
+With Xiang Ping, it's all about the eyes.
+
+523
+00:46:42,433 --> 00:46:45,141
+謝謝你薩姆納女士如果談判繼續，我希望你能和我們一起。
+Thank you, Ms Sumner. If the talks go ahead, I'd like you with us.
+
+524
+00:46:46,737 --> 00:46:48,410
+是的首相
+Yes, Prime Minister.
+
+525
+00:46:49,740 --> 00:46:51,344
+晚上好先生們
+Good evening, gentlemen.
+
+526
+00:46:51,442 --> 00:46:52,853
+- 英格利希先生。- 薩姆納女士。
+- Mr English. - Ms Sumner.
+
+527
+00:46:55,613 --> 00:46:56,819
+對的
+Right.
+
+528
+00:46:58,149 --> 00:47:02,461
+那麼總理什麼時候會出席我們的活動呢？
+So when is the Prime Minister going to grace us with his presence?
+
+529
+00:47:02,820 --> 00:47:04,595
+我是首相。
+I'm the Prime Minister.
+
+530
+00:47:04,689 --> 00:47:06,635
+（鼾聲）是的，你希望如此。
+(SNORTS) Yeah, you wish.
+
+531
+00:47:17,301 --> 00:47:19,542
+好吧所以我們都在這裡。
+All right. So we're all here.
+
+532
+00:47:20,504 --> 00:47:21,539
+（清除喉嚨）
+(CLEARING THROAT)
+
+533
+00:47:22,173 --> 00:47:26,121
+與中國的這些會談至關重要。
+These talks with China are of paramount importance.
+
+534
+00:47:26,177 --> 00:47:27,520
+東南亞的流氓石板
+Rogue slates in Southeast Asia
+
+535
+00:47:27,611 --> 00:47:29,887
+已經開始秘密開發核武器。
+have begun secretly to develop nuclear weapons.
+
+536
+00:47:29,980 --> 00:47:32,859
+讓中國站在我們一邊至關重要。
+It is vital that we get China onside.
+
+537
+00:47:32,950 --> 00:47:35,794
+傳統上，中國對我們的擔憂無動於衷，
+Traditionally, China has been impervious to our concerns,
+
+538
+00:47:35,853 --> 00:47:38,129
+但我相信向平，如果有機會，
+but I believe Xiang Ping, given the opportunity,
+
+539
+00:47:38,189 --> 00:47:41,830
+能夠而且將會幫助化解這種局面。
+can and will help defuse this situation.
+
+540
+00:47:41,959 --> 00:47:44,371
+外交大臣：嗯，憑藉他的親西方立場，
+FOREIGN SECRETARY: Well, with his pro-West stance,
+
+541
+00:47:44,462 --> 00:47:46,237
+它當然提供了一個機會，
+it certainly offers an opportunity,
+
+542
+00:47:46,330 --> 00:47:50,301
+但除非我們能保證他的安全，否則談判無法繼續進行。
+but the talks can't go ahead unless we can guarantee his safety.
+
+543
+00:47:50,368 --> 00:47:52,405
+我相信，只要有正確的安全措施，我們就能做到。
+I believe, with the correct security, that we can.
+
+544
+00:47:52,503 --> 00:47:55,575
+如果Vortex可以運行，那就太危險了
+If Vortex is operational it's just too dangerous
+
+545
+00:47:55,673 --> 00:47:58,552
+外交大臣：我傾向於同意，首相。
+FOREIGN SECRETARY: I'm inclined to agree, Prime Minister.
+
+546
+00:48:00,878 --> 00:48:02,186
+安布羅斯：有一種方法。
+AMBROSE: There is a way.
+
+547
+00:48:03,214 --> 00:48:06,525
+瑞士人願意借給我們《堡壘》。
+The Swiss are willing to lend us Le Bastion.
+
+548
+00:48:06,650 --> 00:48:08,823
+那是他們在阿爾卑斯山的政府堡壘。
+That's their government fortress in the Alps.
+
+549
+00:48:09,220 --> 00:48:13,726
+這是高空建築工程的一個令人驚嘆的例子，
+It's a stunning example of architectural engineering at altitude,
+
+550
+00:48:13,824 --> 00:48:16,668
+並且完全可以解決。
+and completely impregnable.
+
+551
+00:48:16,727 --> 00:48:20,197
+我的意思是，這應該解決我們所有的安全問題。
+I mean, that should solve all our security issues.
+
+552
+00:48:20,998 --> 00:48:22,841
+然後談判繼續進行。
+Then the talks go ahead.
+
+553
+00:48:22,900 --> 00:48:24,880
+帕梅拉，我希望你已經複習了你的普通話。
+Pamela, I hope you've brushed up on your Mandarin.
+
+554
+00:48:25,002 --> 00:48:28,779
+我希望你和我在房間裡，還有你的保安伴郎。
+I'd like you in the room with me, and your best man on security.
+
+555
+00:48:28,873 --> 00:48:30,716
+是的首相
+Yes, Prime Minister.
+
+556
+00:48:32,676 --> 00:48:35,020
+我們在Vortex上進展如何？
+Where are we on Vortex?
+
+557
+00:48:36,180 --> 00:48:37,250
+英語？
+English?
+
+558
+00:48:37,882 --> 00:48:42,888
+漩渦是三個人。費舍爾是其中之一，卡連科是另一個。
+Vortex is three men. Fisher was one, Karlenko was another.
+
+559
+00:48:43,020 --> 00:48:46,900
+卡連科今天在第三人的命令下被殺。
+Karlenko was killed today on the orders of the third.
+
+560
+00:48:48,092 --> 00:48:49,571
+飛馬：有線索嗎？
+PEGASUS: Any leads?
+
+561
+00:48:49,693 --> 00:48:51,866
+是的，但我需要時間。
+Yes, but I need time.
+
+562
+00:48:51,929 --> 00:48:53,772
+飛馬：我們沒有時間。
+PEGASUS: We do not have time.
+
+563
+00:48:53,864 --> 00:48:58,040
+我們需要知道漩渦中第三個人的身份。
+We need to know the identity of the third person in Vortex.
+
+564
+00:49:03,240 --> 00:49:05,049
+給我24小時。
+Give me 24 hours.
+
+565
+00:49:16,787 --> 00:49:18,130
+再來一瓶羅曼尼康帝
+Another bottle of Romaine-Conti?
+
+566
+00:49:19,056 --> 00:49:20,967
+當然了您要點甜點嗎？
+Of course. And would you like to choose dessert?
+
+567
+00:49:21,058 --> 00:49:23,095
+是的你
+Yes. You.
+
+568
+00:49:24,929 --> 00:49:27,102
+帶兩個勺子。
+And bring two spoons.
+
+569
+00:49:27,231 --> 00:49:28,938
+(BOTH咯咯笑）
+(BOTH CHUCKLING)
+
+570
+00:49:31,902 --> 00:49:33,643
+- 乾杯- 乾杯
+- Cheers. - Cheers.
+
+571
+00:49:34,071 --> 00:49:35,744
+乾杯
+Cheers.
+
+572
+00:49:37,908 --> 00:49:41,253
+所以，拜託，約翰尼，你想問我什麼？
+So, come on, Johnny, what was it you wanted to ask me'?
+
+573
+00:49:45,783 --> 00:49:50,163
+西蒙，你知道這是什麼嗎？
+Simon, do you know what this is?
+
+574
+00:49:53,924 --> 00:49:55,801
+某種鑰匙？
+Some sort of key?
+
+575
+00:49:55,926 --> 00:50:01,433
+卡連科和費舍爾都有一個，但他們都因此被殺。
+Karlenko and Fisher both had one, and they were both killed for them.
+
+576
+00:50:02,333 --> 00:50:06,713
+好吧，我會把它交給實驗室的男孩們看看.
+Well, I'll give it to the boys at the lab and see...
+
+577
+00:50:06,804 --> 00:50:13,153
+卡連科告訴我，漩渦中的第三個人在軍情七處。
+Karlenko told me that the third man in Vortex is in MI7.
+
+578
+00:50:19,683 --> 00:50:23,324
+你相信他嗎？
+And you believed him?
+
+579
+00:50:23,988 --> 00:50:30,496
+西蒙，我必須面對面問你一個問題。
+Simon, I have to ask you a question, face to face.
+
+580
+00:50:32,796 --> 00:50:37,142
+你知道可能是誰嗎？
+Do you have any idea who it might be?
+
+581
+00:50:39,837 --> 00:50:43,307
+約翰尼，我以為你要指控我。
+Johnny, I thought you were about to accuse me.
+
+582
+00:50:43,374 --> 00:50:44,819
+不！我的意思是，說實話。
+No! I mean, honestly.
+
+583
+00:50:44,875 --> 00:50:45,979
+(BOTH笑）
+(BOTH LAUGHING)
+
+584
+00:50:46,043 --> 00:50:48,819
+- 什麼？- 西蒙·安布羅斯，邪惡主謀！
+- What? - Simon Ambrose, the evil mastermind!
+
+585
+00:50:48,879 --> 00:50:50,825
+- 不知道停下來- -我們中間的叛徒！
+- Don't. Stop it- - The traitor in our midst!
+
+586
+00:50:50,881 --> 00:50:52,326
+你！你！
+You! You!
+
+587
+00:50:54,018 --> 00:50:55,691
+西蒙，你太有趣了。
+Simon, you are so funny.
+
+588
+00:50:57,087 --> 00:50:58,498
+（咕嚕聲）歇斯底里。
+(GURGLING) Hysterical.
+
+589
+00:50:59,823 --> 00:51:01,029
+哦親愛的
+Oh, dear.
+
+590
+00:51:01,158 --> 00:51:02,159
+（手機鈴聲）
+(MOBILE PHONE BEEPS)
+
+591
+00:51:04,595 --> 00:51:07,201
+西蒙，請原諒我一下？
+Would you excuse me for one moment, Simon?
+
+592
+00:51:21,178 --> 00:51:23,249
+- 先生. - 塔克，不能！這個等待？
+- Sir. - Tucker, can'! this wait?
+
+593
+00:51:23,347 --> 00:51:25,054
+先生，我是安布羅斯。
+Sir, it's Ambrose.
+
+594
+00:51:25,683 --> 00:51:27,424
+是的，我知道是安布羅斯。我要和他一起吃晚飯。
+Yes, I know it's Ambrose. I'm having dinner with him.
+
+595
+00:51:27,518 --> 00:51:30,192
+不他是炫風的第三人
+No, he's the third man in Vortex.
+
+596
+00:51:31,889 --> 00:51:33,869
+西蒙·安布羅斯
+Simon Ambrose?
+
+597
+00:51:35,225 --> 00:51:37,364
+他上的是伊頓公學。
+He went to Eton.
+
+598
+00:51:37,695 --> 00:51:38,696
+(DOOR開放）
+(DOOR OPENS)
+
+599
+00:51:39,697 --> 00:51:40,971
+西蒙
+Simon.
+
+600
+00:51:41,065 --> 00:51:42,203
+別管了
+Leave it.
+
+601
+00:51:45,302 --> 00:51:46,372
+- 你在... - 動
+- What are you... - Move.
+
+602
+00:51:46,470 --> 00:51:48,575
+- 好吧好吧- 快點，動起來。
+- All right, all right. - Come on, move.
+
+603
+00:51:48,706 --> 00:51:50,379
+塔克
+Tucker.
+
+604
+00:51:51,241 --> 00:51:54,745
+- 你說你從來不認識卡連科。- 沒錯.
+- You said you never knew Karlenko. - That's right.
+
+605
+00:51:54,878 --> 00:51:57,415
+那你怎麼解釋這些呢？
+Then how do you explain these?
+
+606
+00:51:58,048 --> 00:52:02,053
+我黑了卡連科的電腦。你和他在莫三比克？
+I hacked into Karlenko's computer. You and him in Mozambique?
+
+607
+00:52:30,180 --> 00:52:33,093
+有時我自己也有麻煩，老夥計。
+Sometimes I have trouble myself, old boy.
+
+608
+00:52:51,769 --> 00:52:53,612
+你是漩渦！你是漩渦中的第三個人！
+You're Vortex! You're the third man in Vortex!
+
+609
+00:52:53,704 --> 00:52:54,876
+塔克，這太荒謬了。
+Tucker, this is ridiculous.
+
+610
+00:52:54,972 --> 00:52:56,042
+（小便）
+(URINATING)
+
+611
+00:52:56,140 --> 00:52:58,051
+抱歉，我一會兒就來。
+Sorry, I'll be with you in just a tick.
+
+612
+00:52:58,375 --> 00:53:00,116
+這是真的，我當時在莫三比克。
+It's true, I was in Mozambique.
+
+613
+00:53:01,045 --> 00:53:02,319
+什麼？
+What?
+
+614
+00:53:02,780 --> 00:53:06,125
+我去那裡是因為帕奇·夸特梅因。
+I was there because of Patch Quartermain.
+
+615
+00:53:06,183 --> 00:53:10,029
+補丁？抱歉，我就等一下。
+Patch? Sorry, I'll just be one second.
+
+616
+00:53:10,120 --> 00:53:12,999
+他就是你要追捕的人。
+He's the man you're after.
+
+617
+00:53:13,490 --> 00:53:15,629
+- 你在虛張聲勢！- 抱歉
+- You're bluffing! - Sorry.
+
+618
+00:53:15,693 --> 00:53:19,038
+我為軍情七處的一個秘密組織工作
+I work for a secret organisation inside MI7
+
+619
+00:53:19,129 --> 00:53:21,837
+專門為抓他而設
+set up specifically to bring him in.
+
+620
+00:53:22,700 --> 00:53:24,680
+一個秘密的特勤局？
+A secret Secret Service?
+
+621
+00:53:24,802 --> 00:53:27,180
+是嗎？它叫什麼？
+Yeah? What's it called?
+
+622
+00:53:27,805 --> 00:53:29,807
+它叫什麼？
+What's it called?
+
+623
+00:53:31,642 --> 00:53:32,985
+阿米蒂奇。
+Armitage.
+
+624
+00:53:33,210 --> 00:53:36,817
+一個叫阿米蒂奇的秘密特勤局？
+A secret secret secret service called Armitage?
+
+625
+00:53:37,214 --> 00:53:39,524
+我們只向總理負責。
+We answer only to the PM.
+
+626
+00:53:41,852 --> 00:53:44,162
+這太了不起了，西蒙……
+It's extraordinary, Simon...
+
+627
+00:53:44,688 --> 00:53:46,031
+安布羅斯：確實如此。
+AMBROSE: Indeed, it is.
+
+628
+00:53:46,156 --> 00:53:49,365
+...你會想一想
+...That you'd think for one moment
+
+629
+00:53:49,493 --> 00:53:54,567
+我會愛上這麼一堆熱氣騰騰的老胡言亂語。
+that I would fall for such a steaming pile of old baloney.
+
+630
+00:53:54,665 --> 00:53:57,908
+幹得好，塔克。你的月度最佳間諜獎可不是白拿的
+Well done, Tucker. You're not Spy of the Month for nothing.
+
+631
+00:53:58,001 --> 00:54:01,210
+- 謝謝你先生- 我來拿
+- Thank you, sir. - Here, let me take that.
+
+632
+00:54:01,338 --> 00:54:02,544
+現在回家吧。
+Now go home.
+
+633
+00:54:03,674 --> 00:54:06,621
+- 什麼？- 是你在胡說八道
+- What? - You're the one talking baloney.
+
+634
+00:54:06,710 --> 00:54:09,520
+你太不自量力了，小子。現在去吧
+You're in way over your head, boy. Now run along.
+
+635
+00:54:09,580 --> 00:54:13,050
+不！我不會去的，先生。他在說謊
+No! I won't go, sir. He's lying.
+
+636
+00:54:13,183 --> 00:54:16,460
+你讓我失望了，你讓服務部門失望了
+You've let me down, you've let the Service down
+
+637
+00:54:16,553 --> 00:54:18,624
+坦率地說，我認為你讓自己失望了。
+and, frankly, I think you've let yourself down.
+
+638
+00:54:18,722 --> 00:54:21,396
+- 但我... - 現在出去！
+- But I... - Now get out!
+
+639
+00:54:26,263 --> 00:54:31,406
+帕奇·夸特梅因是所有人中的佼佼者。炸掉自己的腿？
+Patch Quartermain, of all people. Blowing his own legs off?
+
+640
+00:54:31,535 --> 00:54:34,539
+這就是我所說的深層掩護。
+Now that's what I call deep cover.
+
+641
+00:54:34,605 --> 00:54:36,448
+想想我有多崇拜他。
+And to think how much I admired him.
+
+642
+00:54:36,540 --> 00:54:37,610
+他恨你。
+He hates you.
+
+643
+00:54:38,575 --> 00:54:40,885
+- 真的嗎？- 他一直如此。
+- Really? - He always has.
+
+644
+00:54:40,944 --> 00:54:44,255
+他認為你是個白痴，在軍情七處沒有立足之地，
+He thinks you're a moron with no place in MI7,
+
+645
+00:54:44,381 --> 00:54:48,955
+一個在文法學校的無名小卒所以他才想毀了你。
+a jumped-up grammar school nobody That's why he tried to destroy you.
+
+646
+00:54:50,954 --> 00:54:54,834
+強尼，就因為他毀了你的生活，
+Now, Johnny, just because he ruined your life,
+
+647
+00:54:54,925 --> 00:54:57,769
+那你就沒理由擅自行動獨自拿下他
+that's no reason for you to go rogue and take him down on your own.
+
+648
+00:55:00,430 --> 00:55:04,071
+上帝，不會讓我給你灌輸這種瘋狂的想法。
+God forbid I should put a crazy idea like that in your head.
+
+649
+00:55:06,303 --> 00:55:08,078
+晚安，西蒙。
+Good night, Simon.
+
+650
+00:55:09,139 --> 00:55:13,610
+強尼，你給我看的那把鑰匙。我們可能需要它來抓他。
+Johnny, that key you showed me. We might need it to bring him in.
+
+651
+00:55:19,583 --> 00:55:21,995
+- 謝謝- 不客氣，先生。
+- Thank you. - You're welcome, sir.
+
+652
+00:55:23,620 --> 00:55:24,997
+愚蠢的乳頭。
+Silly tit.
+
+653
+00:55:29,927 --> 00:55:31,133
+中了
+Bingo.
+
+654
+00:55:33,764 --> 00:55:35,766
+- 安排與我們的客戶會面- MADELEINE：當然。
+- Arrange a meeting with our client - MADELEINE: Of course.
+
+655
+00:55:49,179 --> 00:55:50,624
+飛馬座。
+Pegasus.
+
+656
+00:55:51,815 --> 00:55:53,624
+我們找到第三個人了。
+We have the third man.
+
+657
+00:55:56,320 --> 00:55:58,300
+是強尼·英格利希。
+It's Johnny English.
+
+658
+00:56:09,132 --> 00:56:10,634
+你好，帕奇。
+ENGLISH: Hello, Patch.
+
+659
+00:56:11,301 --> 00:56:13,372
+尋求寬恕？
+Looking for forgiveness?
+
+660
+00:56:15,639 --> 00:56:20,486
+你現在一切都結束了，英國人。這是隊伍的盡頭。
+It's all over for you now, English. It's the end of the line.
+
+661
+00:56:20,978 --> 00:56:23,584
+是的，你喜歡這樣，不是嗎，帕奇？
+Yes, you'd like that, wouldn't you, Patch?
+
+662
+00:56:23,680 --> 00:56:27,992
+畢竟，我只是一個新興的文法學校無名小卒，不是嗎？
+After all, I'm just a jumped-up grammar school nobody, aren't I?
+
+663
+00:56:28,518 --> 00:56:30,020
+（咯咯笑）你在說什麼？
+(CHUCKLING) What are you talking about?
+
+664
+00:56:31,321 --> 00:56:36,703
+我知道你是漩渦中的第三個人。
+I know that you are the third man in Vortex.
+
+665
+00:56:40,330 --> 00:56:43,038
+不，約翰尼。你是的
+No, Johnny. You are.
+
+666
+00:56:44,234 --> 00:56:45,679
+不你才是
+No, you are.
+
+667
+00:56:45,736 --> 00:56:47,511
+號你是！
+No. You are!
+
+668
+00:56:49,339 --> 00:56:51,512
+所有特工待命。
+Standby, all agents.
+
+669
+00:56:51,575 --> 00:56:53,851
+一切都到此結束。
+And it all ends here.
+
+670
+00:56:58,882 --> 00:57:00,054
+飛馬：帶走他。
+PEGASUS: Take him.
+
+671
+00:57:02,686 --> 00:57:03,687
+（靜音槍）
+(SILENCED GUNSHOT)
+
+672
+00:57:03,754 --> 00:57:04,858
+（金屬叮噹聲）
+(METALLIC CLANGING)
+
+673
+00:57:16,600 --> 00:57:17,704
+（咕嚕聲）
+(GRUNTS)
+
+674
+00:57:43,393 --> 00:57:44,736
+Johnny.
+Johnny.
+
+675
+00:57:56,807 --> 00:57:57,945
+女人：嘿！看著它！
+WOMAN: Hey! Watch it!
+
+676
+00:58:00,911 --> 00:58:02,948
+抓住他了！動起來！動起來！
+Got him! Move! Move!
+
+677
+00:58:04,581 --> 00:58:06,117
+別失去他。走，走！
+Don't lose him. Go, go!
+
+678
+00:58:06,283 --> 00:58:07,421
+停！
+Halt!
+
+679
+00:58:07,584 --> 00:58:08,585
+(CAR HONING）
+(CAR HONKING)
+
+680
+00:58:21,298 --> 00:58:24,336
+向西進入Vine街。調動所有車輛。
+Heading west into Vine Street. Mobilise all vehicles.
+
+681
+00:59:01,471 --> 00:59:02,472
+白痴！
+Idiot!
+
+682
+00:59:10,547 --> 00:59:13,391
+你失去了他！我不相信
+You've lost him! I don't believe it.
+
+683
+00:59:27,364 --> 00:59:29,844
+餵！你以為你是誰？
+Oi! Who do you think you are?
+
+684
+00:59:33,036 --> 00:59:34,071
+(ALL喘氣）
+(ALL GASPING)
+
+685
+01:00:07,571 --> 01:00:09,778
+你了
+Gotcha.
+
+686
+01:00:28,558 --> 01:00:29,935
+（警笛聲）
+(SIRENS BLARING)
+
+687
+01:00:39,903 --> 01:00:43,077
+特工：英格利希特工，停車！套衫！
+AGENT: Agent English, pull over! Pullover!
+
+688
+01:01:10,167 --> 01:01:11,271
+停下！
+MAN: Stop ii!
+
+689
+01:01:15,305 --> 01:01:16,477
+特工：追上他。
+AGENT: Get after him.
+
+690
+01:01:23,613 --> 01:01:25,183
+(POP立體聲播放的音樂）
+(POP MUSIC PLAYING ON STEREO)
+
+691
+01:01:34,624 --> 01:01:35,659
+（尖叫）
+(SCREAMS)
+
+692
+01:01:35,792 --> 01:01:38,966
+凱特，凱特，我不是漩渦。我被陷害了。
+Kate, Kate, I'm not Vortex. I've been framed.
+
+693
+01:01:40,030 --> 01:01:42,374
+你一定要相信我。
+You must believe me.
+
+694
+01:02:09,226 --> 01:02:10,534
+CHI HAN LY：將如何完成？
+CHI HAN LY: How will it be done?
+
+695
+01:02:14,598 --> 01:02:18,603
+與莫三比克相同。一個人，顯然是單獨工作的。
+Same as in Mozambique. One person, apparently working alone.
+
+696
+01:02:20,070 --> 01:02:21,413
+你選擇了誰？
+Who have you chosen?
+
+697
+01:02:22,072 --> 01:02:23,676
+把它留給我。
+Leave that with me.
+
+698
+01:02:26,576 --> 01:02:31,582
+我在蘇黎世的帳戶。5億美金，商定。
+My account in Zurich. 500 million US dollars, as agreed.
+
+699
+01:02:47,230 --> 01:02:48,607
+你已經出去好幾個小時了
+You've been out for hours
+
+700
+01:02:59,876 --> 01:03:00,946
+（咕嚕聲）
+(GRUNTS)
+
+701
+01:03:01,044 --> 01:03:03,718
+好吧，你很幸運，這只是一個皮外傷。
+Well, you're lucky it was just a flesh wound.
+
+702
+01:03:03,780 --> 01:03:08,160
+聽著，我今晚要去瑞士，但我不在的時候你可以留在這裡。
+Now, look, I'm going to Switzerland tonight, but you can stay here while I'm gone.
+
+703
+01:03:08,885 --> 01:03:09,955
+嗯哼。嗯哼。
+Mmm-hmm. Mmm-hmm.
+
+704
+01:03:10,053 --> 01:03:14,331
+我看了昌巴爾被殺那晚的新聞錄像
+I've been going through the news footage from the night Chambal was killed.
+
+705
+01:03:15,292 --> 01:03:17,329
+而且有些地方不對勁。
+And there's something not right.
+
+706
+01:03:17,427 --> 01:03:19,600
+錢巴爾總統被槍殺幾秒鐘後，
+Seconds after President Chambal was shot,
+
+707
+01:03:19,663 --> 01:03:22,007
+刺客倒地身亡。
+the assassin collapses and dies.
+
+708
+01:03:22,098 --> 01:03:25,341
+屍檢結果顯示心力衰竭。
+And the autopsy says heart failure.
+
+709
+01:03:25,435 --> 01:03:30,475
+但是，如果你查看機密閉路電視錄像……
+But, if you go through the classified CCTV footage...
+
+710
+01:03:31,908 --> 01:03:33,182
+（叮噹聲）
+(CLATTERING)
+
+711
+01:03:33,843 --> 01:03:35,413
+你沒事吧？
+You all right?
+
+712
+01:03:35,945 --> 01:03:37,583
+是的，很好。
+Yeah, fine.
+
+713
+01:03:38,615 --> 01:03:40,686
+看看這個
+Take a look at this.
+
+714
+01:03:41,351 --> 01:03:46,994
+暗殺前十五分鐘，看，他很狂躁。
+Fifteen minutes before the assassination, look, he's manic.
+
+715
+01:03:47,090 --> 01:03:49,764
+他完全失去了對身體的控制
+He's completely lost control of his body
+
+716
+01:03:49,826 --> 01:03:52,830
+然後，突然之間，精神緊張。
+And then, suddenly, catatonic.
+
+717
+01:03:55,332 --> 01:03:56,970
+在這裡，等等。
+Here, wait.
+
+718
+01:03:58,301 --> 01:03:59,507
+那裡
+There.
+
+719
+01:03:59,936 --> 01:04:02,143
+有人在和他說話。
+Someone was talking to him.
+
+720
+01:04:05,942 --> 01:04:09,788
+我認為他不知道自己在做什麼。
+I don't think he had any idea what he was doing.
+
+721
+01:04:09,846 --> 01:04:12,349
+我認為漩渦的秘密武器.
+I think Vortex's secret weapon...
+
+722
+01:04:13,116 --> 01:04:16,359
+是一種精神控制藥物。
+Is a mind control drug.
+
+723
+01:04:16,453 --> 01:04:18,831
+只有一種符合症狀。
+And only one fits the symptoms.
+
+724
+01:04:21,224 --> 01:04:24,467
+克斯.木黴素芭比.
+Timox... Timoxylin Bubby...
+
+725
+01:04:24,527 --> 01:04:26,404
+薩默：莫西琳·巴貝布諾。
+SUMNER: Timoxeline Barbebutenol.
+
+726
+01:04:26,963 --> 01:04:30,308
+中央情報局10年前下令摧毀它。
+The CIA ordered its destruction 10 years ago.
+
+727
+01:04:30,367 --> 01:04:33,814
+而負責處理其的特工..
+And the agent in charge of its disposal...
+
+728
+01:04:34,804 --> 01:04:36,579
+英語：泰特斯·費舍爾。
+ENGLISH: Titus Fisher.
+
+729
+01:04:40,844 --> 01:04:42,983
+我不知道如何感謝你。
+I don't know how to thank you.
+
+730
+01:04:44,381 --> 01:04:45,826
+我想要外賣。
+I'd love a take-away.
+
+731
+01:04:47,150 --> 01:04:48,857
+考慮完成了。
+Consider it done.
+
+732
+01:04:51,388 --> 01:04:52,833
+低空飛行。
+Flying low.
+
+733
+01:05:02,198 --> 01:05:05,543
+強尼你打算怎麼對付旋風
+So, Johnny, what are you going to do about Vortex'?
+
+734
+01:05:07,036 --> 01:05:11,712
+我不知道要是西蒙在就好了他知道該怎麼做。
+I don't know. If only Simon was here. He'd know what to do.
+
+735
+01:05:11,775 --> 01:05:14,255
+你為什麼認為他比你好？
+Why do you think he's better than you?
+
+736
+01:05:14,878 --> 01:05:16,880
+嗯，這個人是神。
+Well, the man's a god.
+
+737
+01:05:17,180 --> 01:05:19,182
+嗯，我更喜歡凡人。
+Well, I prefer mortals.
+
+738
+01:05:21,117 --> 01:05:24,792
+純粹、複雜、令人瘋狂的凡人。
+Pure, complicated, maddening mortals.
+
+739
+01:05:26,689 --> 01:05:29,295
+我開始意識到真正讓我興奮的是
+I've come to realise that what's really exciting to me
+
+740
+01:05:29,392 --> 01:05:34,432
+是巨大的忠誠、決心和勇氣。
+is great loyalty, determination, and courage.
+
+741
+01:05:35,932 --> 01:05:39,106
+從臨床上看，你總是讓我著迷。
+You have always fascinated me, clinically.
+
+742
+01:05:41,237 --> 01:05:42,944
+但現在你.
+But now you...
+
+743
+01:05:44,741 --> 01:05:49,588
+薩姆納女士，你的瞳孔正在擴大。
+Ms Sumner, your pupils are dilating.
+
+744
+01:05:49,979 --> 01:05:51,788
+他們是嗎？
+Are they?
+
+745
+01:05:53,283 --> 01:05:55,786
+你的臉頰變紅了。
+Your cheeks are colouring.
+
+746
+01:05:56,152 --> 01:05:58,428
+眼神交流加深。
+Eye contact deepening.
+
+747
+01:05:58,788 --> 01:06:00,665
+心跳加速
+Heart-rate rising.
+
+748
+01:06:02,959 --> 01:06:08,932
+薩姆納女士，我想我們在感情上泄露了.
+Ms Sumner, I believe we're emotionally leaking.
+
+749
+01:06:10,834 --> 01:06:11,904
+（門鈴響）
+(DOORBELL RINGS)
+
+750
+01:06:12,669 --> 01:06:15,513
+- 臥室，快點。- 當然了
+- The bedroom, quickly. - Absolutely.
+
+751
+01:06:16,172 --> 01:06:17,412
+現在！
+Now!
+
+752
+01:06:25,448 --> 01:06:27,428
+- 餵？- 安布羅斯：你好。
+- Hello? - AMBROSE: Hello.
+
+753
+01:06:27,484 --> 01:06:29,828
+- 哦，西蒙。- 嗨，凱特。
+- Oh, Simon. - Hi, Kate.
+
+754
+01:06:30,420 --> 01:06:32,957
+準備好了嗎？我開車送你去機場。
+You ready? I'll drive you to the airport.
+
+755
+01:06:33,022 --> 01:06:35,662
+薩默：太好了。我去拿我的包。
+SUMNER: How nice. I'll just get my bag.
+
+756
+01:06:40,630 --> 01:06:41,973
+安布羅斯：你一個人嗎？
+AMBROSE: You alone?
+
+757
+01:06:42,098 --> 01:06:43,839
+（低語）不。（大聲）當然。
+(WHISPERING) No. (LOUDER) Of course.
+
+758
+01:06:43,933 --> 01:06:45,105
+安布羅斯：一直在工作嗎？
+AMBROSE: Been working?
+
+759
+01:06:45,168 --> 01:06:48,945
+薩默：一直在複習中國總理。你？
+SUMNER: Been brushing up on the Chinese PM. You?
+
+760
+01:06:49,005 --> 01:06:50,848
+我們正在嘗試追蹤小丑約翰尼·英格利希
+We're trying to track clown Johnny English
+
+761
+01:06:54,544 --> 01:06:58,993
+我們想問他一些關於漩渦的問題。
+There's some questions we want to ask him, about Vortex.
+
+762
+01:06:59,048 --> 01:07:00,686
+我想你沒見過他吧？
+I don't suppose you've seen him, have you?
+
+763
+01:07:00,783 --> 01:07:01,853
+號
+No.
+
+764
+01:07:03,119 --> 01:07:04,962
+不把他藏起來嗎？
+Not hiding him away?
+
+765
+01:07:05,788 --> 01:07:08,962
+不是我喜歡的類型。（笑）我們可以嗎？
+Not my type. (CHUCKLES) Shall we?
+
+766
+01:07:09,125 --> 01:07:10,160
+嗯哼。
+Mmm-hmm.
+
+767
+01:07:51,367 --> 01:07:53,404
+安布羅斯。
+Ambrose.
+
+768
+01:07:53,870 --> 01:07:55,611
+（真空吸塵器呼嘯聲）
+(VACUUM CLEANER WHIRRING)
+
+769
+01:08:22,031 --> 01:08:23,066
+（呼呼聲停止）
+(WHIRRING STOPS)
+
+770
+01:08:45,388 --> 01:08:46,423
+（感嘆）
+(EXCLAIMS)
+
+771
+01:08:50,627 --> 01:08:51,662
+（尖叫）
+(SCREAMS)
+
+772
+01:08:55,498 --> 01:08:56,568
+（英語咕嚕聲）
+(ENGLISH GRUNTING)
+
+773
+01:09:27,130 --> 01:09:29,804
+有一位亞當斯先生要見你，科林。
+There's a Mr Adams to see you, Colin.
+
+774
+01:09:31,434 --> 01:09:34,176
+- 你好，塔克。- 你在這裡做什麼？
+- Hello, Tucker. - What are you doing here?
+
+775
+01:09:34,270 --> 01:09:37,183
+全國的特工都在找你。
+Every agent in the country is after you.
+
+776
+01:09:37,273 --> 01:09:38,684
+我們對安布羅斯的判斷是對的
+We were right about Ambrose
+
+777
+01:09:39,609 --> 01:09:40,713
+「我們」是什麼意思？
+What do you mean "we"?
+
+778
+01:09:40,810 --> 01:09:42,118
+如果我們能夠迅速採取行動，我們仍然可以.
+And if we can act fast, we can still...
+
+779
+01:09:42,178 --> 01:09:44,454
+你不會聽的，是嗎？
+You wouldn't listen, would you?
+
+780
+01:09:44,514 --> 01:09:47,393
+你認為你知道一切。好吧'你不！
+You think you know it all. Well' you don't!
+
+781
+01:09:47,483 --> 01:09:50,293
+成為一名掮客對我來說意味著一切。
+Being an agent means everything to me.
+
+782
+01:09:50,353 --> 01:09:52,629
+而且，多虧了你，我被停職了！
+And, thanks to you, I'm suspended!
+
+783
+01:09:53,990 --> 01:09:56,027
+你們想要一些橙子南瓜嗎？
+Would you boys like some orange squash?
+
+784
+01:09:56,125 --> 01:09:58,002
+- 不了謝謝- 再見，謝謝，媽媽。
+- No, thank you. - Bye, thanks, Mum.
+
+785
+01:10:00,129 --> 01:10:05,477
+塔克、安布羅斯在瑞士。我們在圖廷。
+Tucker, Ambrose is in Switzerland. We are in Tooting.
+
+786
+01:10:06,536 --> 01:10:09,676
+我在這裡是因為我的國家需要我。
+I am here because my country needs me.
+
+787
+01:10:11,708 --> 01:10:14,985
+因為它也需要你。
+And because it needs you, too.
+
+788
+01:10:34,230 --> 01:10:36,938
+- 羅伊斯。- 自動聲音：準備好了，先生。
+- Royce. - AUTOMATED VOICE: Ready, sir.
+
+789
+01:10:37,600 --> 01:10:39,079
+來了
+Come.
+
+790
+01:10:44,507 --> 01:10:46,111
+自動聲音：檢測到障礙物。
+AUTOMATED VOICE: Obstruction detected.
+
+791
+01:10:47,677 --> 01:10:48,712
+（警報聲）
+(ALARM BLARING)
+
+792
+01:11:06,195 --> 01:11:09,608
+設置瑞士的衛星導航讓我們踢一些底部。
+Set the sat nav for Switzerland Let's kick some bottom.
+
+793
+01:11:41,664 --> 01:11:44,907
+自動聲音：您已經到達目的地。
+AUTOMATED VOICE: You have arrived at your destination.
+
+794
+01:11:45,968 --> 01:11:47,743
+祝你好運，先生！
+Good luck, sir!
+
+795
+01:11:56,312 --> 01:12:01,421
+Le Bastion。一條向上，一條向下。
+Le Bastion. One way up, one way down.
+
+796
+01:12:04,654 --> 01:12:06,634
+來吧。我們去拿東西。
+Come on. Let's get the stuff.
+
+797
+01:12:11,594 --> 01:12:15,371
+哇，看。T-2地對空飛彈！
+Whoa, look. The T-2 ground-to-air missile!
+
+798
+01:12:16,432 --> 01:12:19,106
+那是D-7防彈盾牌。
+That's a D-7 bulletproof shield.
+
+799
+01:12:19,368 --> 01:12:21,041
+聽我的，塔克。
+Take it from me, Tucker.
+
+800
+01:12:21,137 --> 01:12:24,016
+當你串貝殼時，我正在研究這些。
+I was working with these while you were stringing conkers.
+
+801
+01:12:24,207 --> 01:12:25,811
+（用外語喋喋不休）
+(CHATTERING IN FOREIGN LANGUAGE)
+
+802
+01:12:54,136 --> 01:12:55,581
+P-8抓鉤？
+The P-8 grapple hook?
+
+803
+01:12:56,739 --> 01:12:57,979
+Check.
+Check.
+
+804
+01:12:58,040 --> 01:12:59,747
+- 英語：估計身高？- 35英尺。
+- ENGLISH: Estimated height? - Thirty-five feet.
+
+805
+01:12:59,842 --> 01:13:01,344
+都是你的，塔克。
+All yours, Tucker.
+
+806
+01:13:01,410 --> 01:13:03,253
+我可以說，先生？
+Can I just say, sir'?
+
+807
+01:13:05,047 --> 01:13:07,186
+這真是太棒了。
+This is just great.
+
+808
+01:13:09,752 --> 01:13:11,561
+好吧，繼續。
+Well, go on.
+
+809
+01:13:19,528 --> 01:13:22,441
+D-16上升器，我們出發。
+The D-16 ascender, and up we go.
+
+810
+01:13:23,332 --> 01:13:24,868
+先生，您確定那是上升器嗎？
+Are you sure that's the ascender, sir?
+
+811
+01:13:24,934 --> 01:13:26,538
+是的，是的，我在任何地方都知道。
+Yes, yes, I'd know it anywhere.
+
+812
+01:13:27,236 --> 01:13:30,376
+特工遇險探員遇險
+AUTOMATED VOICE: Agent in distress. Agent in distress.
+
+813
+01:13:30,439 --> 01:13:32,544
+（警報聲）
+(ALARM BLARING)
+
+814
+01:13:36,112 --> 01:13:37,182
+（模糊）
+(INDISTINCT)
+
+815
+01:13:37,713 --> 01:13:38,748
+(DOG吠叫）
+(DOG BARKING)
+
+816
+01:13:39,682 --> 01:13:43,789
+特工遇險。特工遇險。
+Agent in distress. Agent in distress.
+
+817
+01:13:46,555 --> 01:13:48,262
+我在這裡！
+I am over here!
+
+818
+01:13:48,357 --> 01:13:50,098
+閉嘴！閉嘴！
+Shut up! Shut up!
+
+819
+01:13:50,192 --> 01:13:52,035
+我在這裡！
+I am over here!
+
+820
+01:13:58,768 --> 01:13:59,803
+（警報停止）
+(SIREN STOPS)
+
+821
+01:14:01,938 --> 01:14:04,714
+靜音自動聲音：激活視覺定位器。
+MUFFLED AUTOMATED VOICE: Activating visual locator.
+
+822
+01:14:04,774 --> 01:14:08,244
+三、二、一。
+Three, two, one.
+
+823
+01:14:11,047 --> 01:14:12,082
+（說外語）
+(SPEAKS FOREIGN LANGUAGE)
+
+824
+01:14:15,251 --> 01:14:16,889
+大聲說話的人：第四區有入侵者！
+MAN ON LOUDSPEAKERS: Intruders in Sector Four!
+
+825
+01:14:17,320 --> 01:14:19,493
+(MAN以外語宣布）
+(MAN ANNOUNCING IN FOREIGN LANGUAGE)
+
+826
+01:14:19,755 --> 01:14:20,790
+(DOGS吠叫）
+(DOGS BARKING)
+
+827
+01:14:23,559 --> 01:14:27,166
+親愛的上帝，讓我不要死在瑞士人手中。
+Dear God, let me not die at the hands of the Swiss.
+
+828
+01:14:28,597 --> 01:14:31,806
+塔克，現在聽著。我要你攻擊我
+Tucker, now listen. I want you to attack me
+
+829
+01:14:31,901 --> 01:14:33,505
+- 什麼？- 經過一番掙扎，
+- What? - After a struggle,
+
+830
+01:14:33,602 --> 01:14:37,414
+你可以「逮捕我」並把我當作你的囚犯帶進去。
+you can "arrest me" and take me inside as your prisoner.
+
+831
+01:14:37,473 --> 01:14:40,010
+- 先生，我不能。- 塔克，這是命令。
+- Sir, I can't. - Tucker, that's an order.
+
+832
+01:14:41,344 --> 01:14:43,790
+打我打我
+Hit me. Hit me.
+
+833
+01:14:45,648 --> 01:14:47,150
+來吧，用力點。
+Come on, harder.
+
+834
+01:14:48,084 --> 01:14:50,997
+- 更好了，她'？- （咕嚕聲）是的，好多了。
+- Better, sh'? -(GRUNTING) Yes, much better.
+
+835
+01:14:53,656 --> 01:14:55,636
+我可以看到人們是如何品嘗到這個的。
+I can see how people get a taste for this.
+
+836
+01:14:58,127 --> 01:15:00,437
+我有一個更好的主意。我要開槍打死你！
+I got a better idea. I'll shoot you!
+
+837
+01:15:00,496 --> 01:15:02,169
+不，不，不。
+No, no, no.
+
+838
+01:15:02,298 --> 01:15:04,300
+- 去死吧，漩渦敗類！- 塔克！
+- Die, Vortex scum! - Tucker!
+
+839
+01:15:06,168 --> 01:15:07,943
+（特工用外語大喊）
+(AGENTS SHOUTING IN FOREIGN LANGUAGE)
+
+840
+01:15:10,172 --> 01:15:11,708
+塔克特工！
+Agent Tucker!
+
+841
+01:15:15,177 --> 01:15:16,679
+是強尼·英格利希。
+It's Johnny English.
+
+842
+01:15:19,482 --> 01:15:21,018
+把他包起來。
+Bag him.
+
+843
+01:15:37,733 --> 01:15:39,644
+安布羅斯：玻璃可以承受迫擊炮的攻擊。
+AMBROSE: The glass can withstand mortar attack.
+
+844
+01:15:40,036 --> 01:15:42,983
+門是單向的你可以出去，但沒人能進來。
+The door's one-way. You can get out, but no one gets in.
+
+845
+01:15:43,039 --> 01:15:44,347
+好極了
+Excellent.
+
+846
+01:15:49,011 --> 01:15:50,752
+準備好了嗎斯萊特
+You ready, Slater'?
+
+847
+01:15:57,987 --> 01:16:00,160
+我會讓他們把點心送到你的房間
+I'll have them send refreshments to your room
+
+848
+01:16:00,222 --> 01:16:01,428
+等你準備好了帕伽索斯
+when you're ready, Pegasus.
+
+849
+01:16:01,524 --> 01:16:03,094
+謝謝你一號特工
+Thank you, Agent One.
+
+850
+01:16:12,501 --> 01:16:14,572
+孩子們，我來接手吧。
+I'll take it from here, boys.
+
+851
+01:16:17,273 --> 01:16:19,116
+就在那裡！
+Hold it right there!
+
+852
+01:16:21,077 --> 01:16:22,886
+讓我看看你的身份證。
+Let me see your ID.
+
+853
+01:16:24,213 --> 01:16:26,124
+- 英語：（低語）對不起-這是什麼.
+- ENGLISH: (WHISPERING) Excuse me - What the...
+
+854
+01:16:29,552 --> 01:16:30,758
+停下來！
+Stop!
+
+855
+01:16:32,021 --> 01:16:34,968
+警告，這是指定衝突區。
+Warning, this is a designated conflict zone.
+
+856
+01:16:37,226 --> 01:16:38,864
+（咕嚕聲）
+(GRUNTING)
+
+857
+01:16:40,262 --> 01:16:41,297
+（咯咯笑）
+(CHUCKLES)
+
+858
+01:16:43,532 --> 01:16:46,206
+先生？先生？
+Sir'? Sir?
+
+859
+01:16:53,776 --> 01:16:55,722
+(MEN喋喋不休）
+(MEN CHATTERING)
+
+860
+01:17:01,650 --> 01:17:02,720
+（咕嚕聲）
+(GRUNTS)
+
+861
+01:17:03,652 --> 01:17:06,496
+- 飛馬：非常感謝--不客氣，飛馬。
+- PEGASUS: Thank you so much - You're welcome, Pegasus.
+
+862
+01:17:07,156 --> 01:17:08,464
+英語：Pegasus。
+ENGLISH: Pegasus.
+
+863
+01:17:17,566 --> 01:17:21,412
+去吧去吧
+Go on. Go on.
+
+864
+01:17:26,775 --> 01:17:27,810
+（GASPS）
+(GASPS)
+
+865
+01:17:29,178 --> 01:17:30,486
+那到底是什麼？
+What the hell is that?
+
+866
+01:17:37,086 --> 01:17:40,295
+先生？先生？
+Sir'? Sir?
+
+867
+01:17:42,992 --> 01:17:44,300
+- 英語！- 飛馬座。
+- English! - Pegasus.
+
+868
+01:17:45,661 --> 01:17:48,107
+他們要你殺向平！
+They're going to make you kill Xiang Ping!
+
+869
+01:17:48,164 --> 01:17:49,472
+你瘋了！
+You're insane!
+
+870
+01:17:52,535 --> 01:17:54,310
+特工一號，感謝上帝。
+Agent One, thank God.
+
+871
+01:17:54,637 --> 01:17:59,814
+他不會幫助你。他是Vortex的第三名成員。
+He won't help you. He's the third member of Vortex.
+
+872
+01:17:59,875 --> 01:18:01,855
+不是嗎，西蒙？
+Aren't you, Simon?
+
+873
+01:18:04,380 --> 01:18:08,157
+來這裡給你一些迷幻泡泡糖……
+Here to give you some Timoxy bubby...
+
+874
+01:18:08,217 --> 01:18:10,197
+（口吃）迷幻泡泡糖
+(STUTTERING) Timoxy bubby
+
+875
+01:18:11,854 --> 01:18:14,562
+迷幻泡泡寶寶.
+Timoxy bubby...
+
+876
+01:18:16,792 --> 01:18:22,037
+給你一種藥物，讓你服從他的每一個命令。
+To give you a drug that will make you obey his every command.
+
+877
+01:18:30,639 --> 01:18:32,482
+我很好奇，西蒙。
+I'm intrigued, Simon.
+
+878
+01:18:33,909 --> 01:18:38,051
+您到底將如何管理它？
+How exactly were you going to administer it?
+
+879
+01:18:42,918 --> 01:18:44,556
+通過注射？
+By injection?
+
+880
+01:18:49,592 --> 01:18:53,096
+通風口有一些可怕的氣體？
+Some hideous gas through the air vents?
+
+881
+01:18:59,435 --> 01:19:01,847
+或者在她的飲料中添加興奮劑？
+Or by spiking her drink?
+
+882
+01:19:04,406 --> 01:19:06,511
+莫西克林·巴貝布諾。
+Timoxeline Barbebutenol.
+
+883
+01:19:11,947 --> 01:19:16,259
+他現在隨時都會進入狂躁階段。
+He'll enter the manic phase any moment now.
+
+884
+01:19:17,453 --> 01:19:20,525
+（斯科菲斯）我必須警告你，我接受過抵抗這種事情的訓練。
+(SCOFFS) I have to warn you that I've been trained to resist this kind of thing.
+
+885
+01:19:20,756 --> 01:19:22,531
+（口吃）
+(STUTTERING)
+
+886
+01:19:24,093 --> 01:19:25,868
+你這個豬。
+You swine.
+
+887
+01:19:27,029 --> 01:19:28,702
+特工一號，這是怎麼回事？
+Agent One, what's going on?
+
+888
+01:19:28,764 --> 01:19:31,370
+他在這個階段是相當無害的。
+He's quite harmless at this phase.
+
+889
+01:19:31,433 --> 01:19:33,709
+這種藥物會殺死他，但就在殺死他之前，
+The drug will kill him, but just before it does,
+
+890
+01:19:33,802 --> 01:19:37,113
+會有一個很短的窗口，他會做我告訴他的一切。
+there'll be a short window where he'll do everything I tell him to.
+
+891
+01:19:45,447 --> 01:19:46,551
+可憐的約翰尼。
+Poor Johnny.
+
+892
+01:19:47,883 --> 01:19:49,624
+你從來都不是真正的軍情七處，約翰尼。
+You were never really Ml-7, Johnny.
+
+893
+01:19:49,718 --> 01:19:51,959
+你從來都不是我們中的一員。
+You were never really one of us.
+
+894
+01:19:52,054 --> 01:19:55,399
+現在你即將成為我們最著名的掮客。
+Now you're about to become our most famous agent.
+
+895
+01:20:03,565 --> 01:20:07,069
+你現在要完全按照我告訴你的去做。
+You'll now do exactly as I tell you.
+
+896
+01:20:07,136 --> 01:20:09,912
+你是軍隊和國家的叛徒。
+You are a traitor to the Service and to your country.
+
+897
+01:20:09,972 --> 01:20:11,508
+讓她閉嘴，老夥計。
+Shut her up, old chap.
+
+898
+01:20:13,008 --> 01:20:15,249
+- 鴨子. - 什麼？
+- Duck. - What?
+
+899
+01:20:18,080 --> 01:20:19,582
+我早提醒過你了
+I warned you.
+
+900
+01:20:20,516 --> 01:20:23,087
+好吧，斯萊特。讓他準備好
+Okay, Slater. Let's get him ready.
+
+901
+01:20:26,088 --> 01:20:27,431
+準備好了
+Ready.
+
+902
+01:20:28,257 --> 01:20:31,204
+總理：平總理，很高興終於見到您。
+PRIME MINISTER: Premier Ping, it's a pleasure to finally meet you.
+
+903
+01:20:31,593 --> 01:20:34,005
+我相信您的飛行愉快吧？
+You had a pleasant flight, I trust?
+
+904
+01:20:34,430 --> 01:20:37,434
+我只是問總理飛行是否愉快。
+I was just asking the Premier if he had a pleasant flight.
+
+905
+01:20:39,935 --> 01:20:42,438
+凱特，約翰尼又回到球隊了。
+Kate, Johnny's back on the team.
+
+906
+01:20:42,538 --> 01:20:43,846
+什麼？
+What?
+
+907
+01:20:43,939 --> 01:20:46,510
+一切都已檢查完畢，總理和中國人也已批准。
+It's all checked out and the PM and the Chinese have approved it.
+
+908
+01:20:46,608 --> 01:20:48,519
+- 批准什麼？- 他正在代替帕梅拉。
+- Approved what? - He's standing in for Pamela.
+
+909
+01:20:48,610 --> 01:20:50,681
+是不是很棒？
+Isn't it great?
+
+910
+01:21:00,222 --> 01:21:04,568
+打擾一下。塔克特工。
+Excuse me. Agent Tucker.
+
+911
+01:21:10,132 --> 01:21:13,204
+總理：很好，很好。你妻子還好嗎？
+PRIME MINISTER: Good, good. And your wife is well?
+
+912
+01:21:13,969 --> 01:21:15,915
+（講普通話）
+(SPEAKING MANDARIN)
+
+913
+01:21:17,473 --> 01:21:20,147
+安布羅斯：把它鎖起來，約翰尼。
+AMBROSE: Lock it up, Johnny.
+
+914
+01:21:20,242 --> 01:21:21,653
+總理：太好了。
+PRIME MINISTER: Wonderful.
+
+915
+01:21:23,312 --> 01:21:24,723
+安布羅斯：就是這樣。
+AMBROSE: That's it.
+
+916
+01:21:34,223 --> 01:21:38,763
+總理，我非常感謝你同意在這個時候會見我。
+Premier, I am most grateful you have agreed to meet me at this time.
+
+917
+01:21:39,828 --> 01:21:42,331
+（講普通話）
+(SPEAKING MANDARIN)
+
+918
+01:21:45,567 --> 01:21:47,410
+這是我們的榮幸。
+It is our pleasure.
+
+919
+01:21:48,337 --> 01:21:49,577
+保持這種語氣首相
+Maintain that tone, Prime Minister.
+
+920
+01:21:49,671 --> 01:21:51,446
+避免對抗，保持眼神接觸。
+Avoid confrontation, keep eye contact.
+
+921
+01:21:52,841 --> 01:21:55,185
+我可以向你保證，中國人民
+I can assure you that the Chinese people
+
+922
+01:21:55,277 --> 01:22:00,283
+一直認為英國人民非常可怕。
+have always regarded the British people as completely horrible.
+
+923
+01:22:02,184 --> 01:22:04,095
+- 尊敬的。- 尊敬的。
+- Honourable. - Honourable.
+
+924
+01:22:05,120 --> 01:22:07,532
+完全值得尊敬。
+Completely honourable.
+
+925
+01:22:08,357 --> 01:22:09,768
+當然了
+Of course.
+
+926
+01:22:11,427 --> 01:22:13,373
+我很想見見...
+I was very keen to meet...
+
+927
+01:22:21,470 --> 01:22:23,313
+（搖擺）
+(SWISHING)
+
+928
+01:22:31,647 --> 01:22:34,560
+約翰尼，站起來，去地下水位。
+Johnny, stand up and go to the water table.
+
+929
+01:22:40,556 --> 01:22:43,059
+首相：總理，我相信目前的危險
+PRIME MINISTER: Premier, I believe the present danger
+
+930
+01:22:43,158 --> 01:22:44,899
+如果我們迅速採取行動，就可以避免這種情況。
+can be averted if we act swiftly.
+
+931
+01:22:44,993 --> 01:22:47,064
+去你的右口袋。
+Go to your right pocket.
+
+932
+01:22:50,732 --> 01:22:52,803
+我們為飛馬設計了它。
+We designed it for Pegasus.
+
+933
+01:22:52,901 --> 01:22:55,575
+好吧，現在已經太晚了。
+Well, it's too bloody late now.
+
+934
+01:22:59,241 --> 01:23:00,345
+表現得自然點就行了。
+Just act natural.
+
+935
+01:23:07,983 --> 01:23:09,018
+（SIGHS）
+(SIGHS)
+
+936
+01:23:14,189 --> 01:23:16,328
+- 首相傳統上- 有點不對勁。
+- Prime Minister, traditionally... - Somethings wrong.
+
+937
+01:23:16,425 --> 01:23:18,996
+...中國對建議的反應並不好。
+...China does not respond well to advice...
+
+938
+01:23:19,094 --> 01:23:20,767
+拉出槍管。
+Pull out the barrel.
+
+939
+01:23:23,432 --> 01:23:26,777
+現在，約翰尼，我要你殺了向平。
+Now, Johnny, I want you to kill Xiang Ping.
+
+940
+01:23:30,038 --> 01:23:31,881
+哦，親愛的上帝，不。
+Oh, dear God, no.
+
+941
+01:23:34,610 --> 01:23:36,021
+他被控制了。
+He's being controlled.
+
+942
+01:23:36,111 --> 01:23:37,556
+外交大臣：誰？
+FOREIGN SECRETARY: By who?
+
+943
+01:23:38,180 --> 01:23:39,523
+塔克：安布羅斯。
+TUCKER: Ambrose.
+
+944
+01:23:40,616 --> 01:23:41,993
+射殺向萍！
+Shoot Xiang Ping!
+
+945
+01:23:46,622 --> 01:23:50,968
+思想必須是身體的主人。
+Mind must be master of the body.
+
+946
+01:23:54,296 --> 01:23:56,139
+安布羅斯：他正在抵制。
+AMBROSE: He's resisting it.
+
+947
+01:23:57,466 --> 01:24:00,640
+他的左手正在與右手搏鬥。
+His left hand is fighting the right hand.
+
+948
+01:24:05,407 --> 01:24:06,977
+快點，約翰尼。
+Come on, Johnny.
+
+949
+01:24:08,010 --> 01:24:09,489
+塔克：如果我可以中斷頻率，
+TUCKER: If I can interrupt the frequency,
+
+950
+01:24:09,578 --> 01:24:11,524
+我可以阻止安布羅斯和他聯繫。
+I could stop Ambrose from communicating with him.
+
+951
+01:24:11,813 --> 01:24:12,848
+（咕嚕聲）
+(GRUNTS)
+
+952
+01:24:28,997 --> 01:24:30,704
+英語站起來
+English, stand up!
+
+953
+01:24:41,009 --> 01:24:42,181
+快，快。
+TUCKER: Come on. Come on.
+
+954
+01:24:45,614 --> 01:24:47,389
+他50秒內就會死，長官。
+He'll be dead in 50 seconds, sir.
+
+955
+01:24:50,185 --> 01:24:51,391
+塔克！
+Tucker!
+
+956
+01:24:52,187 --> 01:24:53,359
+來吧
+Come on.
+
+957
+01:24:54,356 --> 01:24:56,131
+- 扣動扳機！- 塔克：我加入了。
+- Pull the trigger! - TUCKER: I'm in.
+
+958
+01:24:56,358 --> 01:24:58,463
+（舞蹈音樂刺耳）
+(DANCE MUSIC BLARING)
+
+959
+01:25:13,408 --> 01:25:14,978
+（無線電靜態）
+(RADIO STATIC)
+
+960
+01:25:15,077 --> 01:25:16,147
+（音樂停止）
+(MUSIC STOPS)
+
+961
+01:25:17,212 --> 01:25:19,158
+聽我說，我是西蒙·安布羅斯，
+Listen to me, this is Simon Ambrose,
+
+962
+01:25:19,247 --> 01:25:22,057
+(ON我命令你射殺向平！
+(ON INTERCOM) and I order you to shoot Xiang Ping!
+
+963
+01:25:25,921 --> 01:25:27,059
+十秒，長官。
+Ten seconds, sir.
+
+964
+01:25:29,558 --> 01:25:30,764
+著火了！
+Fire!
+
+965
+01:25:37,766 --> 01:25:38,836
+（咕嚕聲）
+(GRUNTING)
+
+966
+01:25:41,503 --> 01:25:43,141
+走，走，走。
+Go, go, go.
+
+967
+01:25:43,238 --> 01:25:45,275
+是時候離開這裡了。
+Time to get out of here.
+
+968
+01:25:49,745 --> 01:25:51,088
+停火！
+Hold your fire!
+
+969
+01:25:52,080 --> 01:25:53,525
+站住！
+Stand down!
+
+970
+01:26:06,428 --> 01:26:08,203
+（心臟監視器蜂鳴聲）
+(HEART MONITOR BEEPING)
+
+971
+01:26:19,107 --> 01:26:20,211
+他的脈搏在下降。
+His pulse is dropping.
+
+972
+01:26:20,308 --> 01:26:21,719
+別失去他！
+Don't lose him!
+
+973
+01:26:21,810 --> 01:26:23,289
+來吧，先生。
+Come on, sir.
+
+974
+01:27:07,155 --> 01:27:12,434
+王：打開你的頭，英國人，你就會重生。
+WANG: Open your head, English, and you shall be reborn.
+
+975
+01:27:25,507 --> 01:27:27,111
+快到了
+Almost there.
+
+976
+01:27:55,871 --> 01:27:57,475
+謝謝你，凱特。
+Thank you, Kate.
+
+977
+01:27:57,572 --> 01:27:58,880
+我只是路過。
+I was passing.
+
+978
+01:27:59,541 --> 01:28:00,918
+塔克：先生。
+TUCKER: Sir.
+
+979
+01:28:01,042 --> 01:28:02,385
+塔克！
+Tucker!
+
+980
+01:28:03,645 --> 01:28:05,056
+歡迎回來，先生。
+Welcome back, sir.
+
+981
+01:28:05,380 --> 01:28:06,450
+謝謝你，塔克。
+Thank you, Tucker.
+
+982
+01:28:06,548 --> 01:28:07,925
+如果你不介意的話，我不會吻你。
+I won't kiss you, if you don't mind.
+
+983
+01:28:08,049 --> 01:28:09,722
+隨便了
+Well, whatever.
+
+984
+01:28:13,722 --> 01:28:14,894
+安布羅斯在哪裡？
+Where's Ambrose?
+
+985
+01:28:26,835 --> 01:28:28,439
+英語？
+English?
+
+986
+01:28:28,570 --> 01:28:30,777
+先生.先生，你在做什麼？
+Sir. What are you doing, sir'?
+
+987
+01:28:30,906 --> 01:28:35,286
+準則17-5：永遠不要質疑該領域的高級特工。
+Guideline 17-5: Never question a senior agent in the field.
+
+988
+01:28:35,410 --> 01:28:36,616
+不！
+No!
+
+989
+01:30:17,379 --> 01:30:20,360
+安布羅斯，你這個五星級的狗屎。
+Ambrose' you five-star turd.
+
+990
+01:30:20,515 --> 01:30:21,550
+（安布羅斯咕嚕聲）
+(AMBROSE GRUNTS)
+
+991
+01:30:27,188 --> 01:30:29,099
+(BOTH咕嚕聲）
+(BOTH GRUNTING)
+
+992
+01:30:45,240 --> 01:30:47,379
+又一個混蛋，約翰尼。
+Another balls-up, Johnny.
+
+993
+01:30:56,217 --> 01:30:57,218
+哦
+Ooh.
+
+994
+01:30:59,087 --> 01:31:00,725
+你怎麼了？
+What's the matter with you?
+
+995
+01:31:02,924 --> 01:31:03,959
+（打哈欠）
+(YAWNING)
+
+996
+01:31:21,309 --> 01:31:23,084
+（咕嚕聲）
+(GRUNTING)
+
+997
+01:31:24,779 --> 01:31:26,417
+都結束了安布羅斯
+It's all over, Ambrose.
+
+998
+01:31:28,083 --> 01:31:32,623
+你可以背叛你的國家，你可以欺騙你的朋友，
+You can betray your country, you can cheat your friends,
+
+999
+01:31:32,754 --> 01:31:36,258
+但你逃不掉強尼·英格利希
+but you can't get away from Johnny English...
+
+1000
+01:31:36,624 --> 01:31:37,659
+（尖叫）
+(SCREAMING)
+
+1001
+01:31:40,328 --> 01:31:41,932
+（咕嚕聲）
+(GRUNTING)
+
+1002
+01:31:52,674 --> 01:31:54,620
+再見，強尼！
+So long, Johnny!
+
+1003
+01:31:56,678 --> 01:31:57,782
+（槍聲）
+(GUNSHOT)
+
+1004
+01:32:00,982 --> 01:32:02,359
+D-7
+The D-7.
+
+1005
+01:32:03,284 --> 01:32:05,457
+防彈盾牌！
+The bulletproof shield!
+
+1006
+01:32:07,022 --> 01:32:09,525
+嘿！它不起作用！
+Hey! It's not working!
+
+1007
+01:32:09,958 --> 01:32:11,995
+這是T-2，先生！
+It's the T-2, sir!
+
+1008
+01:32:12,127 --> 01:32:14,835
+- 他...哦，他還活著！- 這是T-2！
+- Is he... Oh, he's alive! - It's the T-2!
+
+1009
+01:32:15,296 --> 01:32:17,503
+關閉它。關閉ii！
+Close it. Close ii!
+
+1010
+01:32:17,632 --> 01:32:19,305
+愚蠢的事情！
+Stupid thing!
+
+1011
+01:32:32,547 --> 01:32:34,026
+哦，約翰尼。
+Oh, Johnny.
+
+1012
+01:32:39,654 --> 01:32:41,065
+T-2。
+The T-2.
+
+1013
+01:32:44,993 --> 01:32:48,406
+塔克，你這個聰明的孩子。
+Tucker, you clever boy.
+
+1014
+01:33:08,850 --> 01:33:10,090
+首相：我非常高興。
+PRIME MINISTER: I couldn't be more delighted.
+
+1015
+01:33:10,185 --> 01:33:12,256
+Vortex的付款人已被捕，
+Vortex's paymasters have been arrested,
+
+1016
+01:33:12,353 --> 01:33:16,199
+中國已向英國和英國表示感謝。
+and China has expressed its gratitude to both Britain and the Service.
+
+1017
+01:33:17,692 --> 01:33:19,228
+我們欠英語很多。
+We owe English a great deal.
+
+1018
+01:33:23,531 --> 01:33:26,910
+嗯，恢復他的爵士頭銜確實是一個可愛的舉動。
+Well, reinstating his knighthood is a truly lovely gesture.
+
+1019
+01:33:27,035 --> 01:33:28,412
+這對他來說意味著整個世界。
+And it will mean the world to him.
+
+1020
+01:33:30,872 --> 01:33:32,909
+女王陛下很快就會和他在一起。
+Her Majesty will be with him shortly.
+
+1021
+01:34:01,569 --> 01:34:02,604
+（尖叫）
+(SCREAMING)
+
+1022
+01:34:18,620 --> 01:34:20,759
+抓住你了！你了
+Gotcha! Gotcha.
+
+1023
+01:34:33,001 --> 01:34:34,344
+抓到你了！
+Got you!
+
+1024
+01:34:37,438 --> 01:34:40,647
+英語：我受夠了你，你這個老奶牛！
+ENGLISH: Just about had enough of you, you old cow!
+
+1025
+01:34:40,708 --> 01:34:43,655
+你哪兒也去不了！飛馬！
+You're going nowhere! Pegasus!
+
+1026
+01:34:43,711 --> 01:34:44,815
+英語！
+English!
+
+1027
+01:34:44,879 --> 01:34:49,191
+是她！這是殺手級清潔工！終於，我抓到她了！
+It's her! It's the killer cleaner! Finally, I've got her!
+
+1028
+01:34:51,719 --> 01:34:54,791
+你永遠不知道什麼時候結束，不是嗎？
+You never know when it's over, do you?
+
+1029
+01:34:54,856 --> 01:34:59,737
+好吧，結束了！
+Well, it's over, over, over, over, over!
+
+1030
+01:35:20,582 --> 01:35:22,255
+(SLOW歌曲演奏）
+(SLOW SONG PLAYING)
+
+1031
+01:38:34,208 --> 01:38:36,017
+我不知道如何感謝你。
+I don't know how to thank you.
+
+1032
+01:38:36,077 --> 01:38:37,613
+我想要外賣。
+I'd love a take-away.
+
+1033
+01:38:39,013 --> 01:38:41,357
+考慮完成了。
+Consider it done.
+
+1034
+01:39:01,269 --> 01:39:02,873
+（在立體聲上演奏的古典音樂）
+(CLASSICAL MUSIC PLAYING ON STEREO)
+
